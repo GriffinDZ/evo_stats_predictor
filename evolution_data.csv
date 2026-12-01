@@ -1,0 +1,472 @@
+pre_evolution_name,pre_evolution_id,pre_evolution_height,pre_evolution_weight,pre_evolution_hp,pre_evolution_attack,pre_evolution_defense,pre_evolution_special-attack,pre_evolution_special-defense,pre_evolution_speed,pre_evolution_types,pre_evolution_sprite,evolution_name,evolution_id,evolution_height,evolution_weight,evolution_hp,evolution_attack,evolution_defense,evolution_special-attack,evolution_special-defense,evolution_speed,evolution_types,evolution_sprite,hp_change,attack_change,defense_change,special-attack_change,special-defense_change,speed_change
+bulbasaur,1,7,69,45,49,49,65,65,45,"grass, poison",sprites\bulbasaur.png,ivysaur,2,10,130,60,62,63,80,80,60,"grass, poison",sprites\ivysaur.png,15,13,14,15,15,15
+ivysaur,2,10,130,60,62,63,80,80,60,"grass, poison",sprites\ivysaur.png,venusaur,3,20,1000,80,82,83,100,100,80,"grass, poison",sprites\venusaur.png,20,20,20,20,20,20
+charmander,4,6,85,39,52,43,60,50,65,fire,sprites\charmander.png,charmeleon,5,11,190,58,64,58,80,65,80,fire,sprites\charmeleon.png,19,12,15,20,15,15
+charmeleon,5,11,190,58,64,58,80,65,80,fire,sprites\charmeleon.png,charizard,6,17,905,78,84,78,109,85,100,"fire, flying",sprites\charizard.png,20,20,20,29,20,20
+squirtle,7,5,90,44,48,65,50,64,43,water,sprites\squirtle.png,wartortle,8,10,225,59,63,80,65,80,58,water,sprites\wartortle.png,15,15,15,15,16,15
+wartortle,8,10,225,59,63,80,65,80,58,water,sprites\wartortle.png,blastoise,9,16,855,79,83,100,85,105,78,water,sprites\blastoise.png,20,20,20,20,25,20
+caterpie,10,3,29,45,30,35,20,20,45,bug,sprites\caterpie.png,metapod,11,7,99,50,20,55,25,25,30,bug,sprites\metapod.png,5,-10,20,5,5,-15
+metapod,11,7,99,50,20,55,25,25,30,bug,sprites\metapod.png,butterfree,12,11,320,60,45,50,90,80,70,"bug, flying",sprites\butterfree.png,10,25,-5,65,55,40
+weedle,13,3,32,40,35,30,20,20,50,"bug, poison",sprites\weedle.png,kakuna,14,6,100,45,25,50,25,25,35,"bug, poison",sprites\kakuna.png,5,-10,20,5,5,-15
+kakuna,14,6,100,45,25,50,25,25,35,"bug, poison",sprites\kakuna.png,beedrill,15,10,295,65,90,40,45,80,75,"bug, poison",sprites\beedrill.png,20,65,-10,20,55,40
+pidgey,16,3,18,40,45,40,35,35,56,"normal, flying",sprites\pidgey.png,pidgeotto,17,11,300,63,60,55,50,50,71,"normal, flying",sprites\pidgeotto.png,23,15,15,15,15,15
+pidgeotto,17,11,300,63,60,55,50,50,71,"normal, flying",sprites\pidgeotto.png,pidgeot,18,15,395,83,80,75,70,70,101,"normal, flying",sprites\pidgeot.png,20,20,20,20,20,30
+rattata,19,3,35,30,56,35,25,35,72,normal,sprites\rattata.png,raticate,20,7,185,55,81,60,50,70,97,normal,sprites\raticate.png,25,25,25,25,35,25
+spearow,21,3,20,40,60,30,31,31,70,"normal, flying",sprites\spearow.png,fearow,22,12,380,65,90,65,61,61,100,"normal, flying",sprites\fearow.png,25,30,35,30,30,30
+ekans,23,20,69,35,60,44,40,54,55,poison,sprites\ekans.png,arbok,24,35,650,60,95,69,65,79,80,poison,sprites\arbok.png,25,35,25,25,25,25
+pichu,172,3,20,20,40,15,35,35,60,electric,sprites\pichu.png,pikachu,25,4,60,35,55,40,50,50,90,electric,sprites\pikachu.png,15,15,25,15,15,30
+pikachu,25,4,60,35,55,40,50,50,90,electric,sprites\pikachu.png,raichu,26,8,300,60,90,55,90,80,110,electric,sprites\raichu.png,25,35,15,40,30,20
+sandshrew,27,6,120,50,75,85,20,30,40,ground,sprites\sandshrew.png,sandslash,28,10,295,75,100,110,45,55,65,ground,sprites\sandslash.png,25,25,25,25,25,25
+nidoran-f,29,4,70,55,47,52,40,40,41,poison,sprites\nidoran-f.png,nidorina,30,8,200,70,62,67,55,55,56,poison,sprites\nidorina.png,15,15,15,15,15,15
+nidorina,30,8,200,70,62,67,55,55,56,poison,sprites\nidorina.png,nidoqueen,31,13,600,90,92,87,75,85,76,"poison, ground",sprites\nidoqueen.png,20,30,20,20,30,20
+nidoran-m,32,5,90,46,57,40,40,40,50,poison,sprites\nidoran-m.png,nidorino,33,9,195,61,72,57,55,55,65,poison,sprites\nidorino.png,15,15,17,15,15,15
+nidorino,33,9,195,61,72,57,55,55,65,poison,sprites\nidorino.png,nidoking,34,14,620,81,102,77,85,75,85,"poison, ground",sprites\nidoking.png,20,30,20,30,20,20
+cleffa,173,3,30,50,25,28,45,55,15,fairy,sprites\cleffa.png,clefairy,35,6,75,70,45,48,60,65,35,fairy,sprites\clefairy.png,20,20,20,15,10,20
+clefairy,35,6,75,70,45,48,60,65,35,fairy,sprites\clefairy.png,clefable,36,13,400,95,70,73,95,90,60,fairy,sprites\clefable.png,25,25,25,35,25,25
+vulpix,37,6,99,38,41,40,50,65,65,fire,sprites\vulpix.png,ninetales,38,11,199,73,76,75,81,100,100,fire,sprites\ninetales.png,35,35,35,31,35,35
+igglybuff,174,3,10,90,30,15,40,20,15,"normal, fairy",sprites\igglybuff.png,jigglypuff,39,5,55,115,45,20,45,25,20,"normal, fairy",sprites\jigglypuff.png,25,15,5,5,5,5
+jigglypuff,39,5,55,115,45,20,45,25,20,"normal, fairy",sprites\jigglypuff.png,wigglytuff,40,10,120,140,70,45,85,50,45,"normal, fairy",sprites\wigglytuff.png,25,25,25,40,25,25
+zubat,41,8,75,40,45,35,30,40,55,"poison, flying",sprites\zubat.png,golbat,42,16,550,75,80,70,65,75,90,"poison, flying",sprites\golbat.png,35,35,35,35,35,35
+golbat,42,16,550,75,80,70,65,75,90,"poison, flying",sprites\golbat.png,crobat,169,18,750,85,90,80,70,80,130,"poison, flying",sprites\crobat.png,10,10,10,5,5,40
+oddish,43,5,54,45,50,55,75,65,30,"grass, poison",sprites\oddish.png,gloom,44,8,86,60,65,70,85,75,40,"grass, poison",sprites\gloom.png,15,15,15,10,10,10
+gloom,44,8,86,60,65,70,85,75,40,"grass, poison",sprites\gloom.png,vileplume,45,12,186,75,80,85,110,90,50,"grass, poison",sprites\vileplume.png,15,15,15,25,15,10
+gloom,44,8,86,60,65,70,85,75,40,"grass, poison",sprites\gloom.png,bellossom,182,4,58,75,80,95,90,100,50,grass,sprites\bellossom.png,15,15,25,5,25,10
+paras,46,3,54,35,70,55,45,55,25,"bug, grass",sprites\paras.png,parasect,47,10,295,60,95,80,60,80,30,"bug, grass",sprites\parasect.png,25,25,25,15,25,5
+venonat,48,10,300,60,55,50,40,55,45,"bug, poison",sprites\venonat.png,venomoth,49,15,125,70,65,60,90,75,90,"bug, poison",sprites\venomoth.png,10,10,10,50,20,45
+diglett,50,2,8,10,55,25,35,45,95,ground,sprites\diglett.png,dugtrio,51,7,333,35,100,50,50,70,120,ground,sprites\dugtrio.png,25,45,25,15,25,25
+meowth,52,4,42,40,45,35,40,40,90,normal,sprites\meowth.png,persian,53,10,320,65,70,60,65,65,115,normal,sprites\persian.png,25,25,25,25,25,25
+meowth,52,4,42,40,45,35,40,40,90,normal,sprites\meowth.png,perrserker,863,8,280,70,110,100,50,60,50,steel,sprites\perrserker.png,30,65,65,10,20,-40
+psyduck,54,8,196,50,52,48,65,50,55,water,sprites\psyduck.png,golduck,55,17,766,80,82,78,95,80,85,water,sprites\golduck.png,30,30,30,30,30,30
+mankey,56,5,280,40,80,35,35,45,70,fighting,sprites\mankey.png,primeape,57,10,320,65,105,60,60,70,95,fighting,sprites\primeape.png,25,25,25,25,25,25
+primeape,57,10,320,65,105,60,60,70,95,fighting,sprites\primeape.png,annihilape,979,12,560,110,115,80,50,90,90,"fighting, ghost",sprites\annihilape.png,45,10,20,-10,20,-5
+growlithe,58,7,190,55,70,45,70,50,60,fire,sprites\growlithe.png,arcanine,59,19,1550,90,110,80,100,80,95,fire,sprites\arcanine.png,35,40,35,30,30,35
+poliwag,60,6,124,40,50,40,40,40,90,water,sprites\poliwag.png,poliwhirl,61,10,200,65,65,65,50,50,90,water,sprites\poliwhirl.png,25,15,25,10,10,0
+poliwhirl,61,10,200,65,65,65,50,50,90,water,sprites\poliwhirl.png,poliwrath,62,13,540,90,95,95,70,90,70,"water, fighting",sprites\poliwrath.png,25,30,30,20,40,-20
+poliwhirl,61,10,200,65,65,65,50,50,90,water,sprites\poliwhirl.png,politoed,186,11,339,90,75,75,90,100,70,water,sprites\politoed.png,25,10,10,40,50,-20
+abra,63,9,195,25,20,15,105,55,90,psychic,sprites\abra.png,kadabra,64,13,565,40,35,30,120,70,105,psychic,sprites\kadabra.png,15,15,15,15,15,15
+kadabra,64,13,565,40,35,30,120,70,105,psychic,sprites\kadabra.png,alakazam,65,15,480,55,50,45,135,95,120,psychic,sprites\alakazam.png,15,15,15,15,25,15
+machop,66,8,195,70,80,50,35,35,35,fighting,sprites\machop.png,machoke,67,15,705,80,100,70,50,60,45,fighting,sprites\machoke.png,10,20,20,15,25,10
+machoke,67,15,705,80,100,70,50,60,45,fighting,sprites\machoke.png,machamp,68,16,1300,90,130,80,65,85,55,fighting,sprites\machamp.png,10,30,10,15,25,10
+bellsprout,69,7,40,50,75,35,70,30,40,"grass, poison",sprites\bellsprout.png,weepinbell,70,10,64,65,90,50,85,45,55,"grass, poison",sprites\weepinbell.png,15,15,15,15,15,15
+weepinbell,70,10,64,65,90,50,85,45,55,"grass, poison",sprites\weepinbell.png,victreebel,71,17,155,80,105,65,100,70,70,"grass, poison",sprites\victreebel.png,15,15,15,15,25,15
+tentacool,72,9,455,40,40,35,50,100,70,"water, poison",sprites\tentacool.png,tentacruel,73,16,550,80,70,65,80,120,100,"water, poison",sprites\tentacruel.png,40,30,30,30,20,30
+geodude,74,4,200,40,80,100,30,30,20,"rock, ground",sprites\geodude.png,graveler,75,10,1050,55,95,115,45,45,35,"rock, ground",sprites\graveler.png,15,15,15,15,15,15
+graveler,75,10,1050,55,95,115,45,45,35,"rock, ground",sprites\graveler.png,golem,76,14,3000,80,120,130,55,65,45,"rock, ground",sprites\golem.png,25,25,15,10,20,10
+ponyta,77,10,300,50,85,55,65,65,90,fire,sprites\ponyta.png,rapidash,78,17,950,65,100,70,80,80,105,fire,sprites\rapidash.png,15,15,15,15,15,15
+slowpoke,79,12,360,90,65,65,40,40,15,"water, psychic",sprites\slowpoke.png,slowbro,80,16,785,95,75,110,100,80,30,"water, psychic",sprites\slowbro.png,5,10,45,60,40,15
+slowpoke,79,12,360,90,65,65,40,40,15,"water, psychic",sprites\slowpoke.png,slowking,199,20,795,95,75,80,100,110,30,"water, psychic",sprites\slowking.png,5,10,15,60,70,15
+magnemite,81,3,60,25,35,70,95,55,45,"electric, steel",sprites\magnemite.png,magneton,82,10,600,50,60,95,120,70,70,"electric, steel",sprites\magneton.png,25,25,25,25,15,25
+magneton,82,10,600,50,60,95,120,70,70,"electric, steel",sprites\magneton.png,magnezone,462,12,1800,70,70,115,130,90,60,"electric, steel",sprites\magnezone.png,20,10,20,10,20,-10
+farfetchd,83,8,150,52,90,55,58,62,60,"normal, flying",sprites\farfetchd.png,sirfetchd,865,8,1170,62,135,95,68,82,65,fighting,sprites\sirfetchd.png,10,45,40,10,20,5
+doduo,84,14,392,35,85,45,35,35,75,"normal, flying",sprites\doduo.png,dodrio,85,18,852,60,110,70,60,60,110,"normal, flying",sprites\dodrio.png,25,25,25,25,25,35
+seel,86,11,900,65,45,55,45,70,45,water,sprites\seel.png,dewgong,87,17,1200,90,70,80,70,95,70,"water, ice",sprites\dewgong.png,25,25,25,25,25,25
+grimer,88,9,300,80,80,50,40,50,25,poison,sprites\grimer.png,muk,89,12,300,105,105,75,65,100,50,poison,sprites\muk.png,25,25,25,25,50,25
+shellder,90,3,40,30,65,100,45,25,40,water,sprites\shellder.png,cloyster,91,15,1325,50,95,180,85,45,70,"water, ice",sprites\cloyster.png,20,30,80,40,20,30
+gastly,92,13,1,30,35,30,100,35,80,"ghost, poison",sprites\gastly.png,haunter,93,16,1,45,50,45,115,55,95,"ghost, poison",sprites\haunter.png,15,15,15,15,20,15
+haunter,93,16,1,45,50,45,115,55,95,"ghost, poison",sprites\haunter.png,gengar,94,15,405,60,65,60,130,75,110,"ghost, poison",sprites\gengar.png,15,15,15,15,20,15
+onix,95,88,2100,35,45,160,30,45,70,"rock, ground",sprites\onix.png,steelix,208,92,4000,75,85,200,55,65,30,"steel, ground",sprites\steelix.png,40,40,40,25,20,-40
+drowzee,96,10,324,60,48,45,43,90,42,psychic,sprites\drowzee.png,hypno,97,16,756,85,73,70,73,115,67,psychic,sprites\hypno.png,25,25,25,30,25,25
+krabby,98,4,65,30,105,90,25,25,50,water,sprites\krabby.png,kingler,99,13,600,55,130,115,50,50,75,water,sprites\kingler.png,25,25,25,25,25,25
+voltorb,100,5,104,40,30,50,55,55,100,electric,sprites\voltorb.png,electrode,101,12,666,60,50,70,80,80,150,electric,sprites\electrode.png,20,20,20,25,25,50
+exeggcute,102,4,25,60,40,80,60,45,40,"grass, psychic",sprites\exeggcute.png,exeggutor,103,20,1200,95,95,85,125,75,55,"grass, psychic",sprites\exeggutor.png,35,55,5,65,30,15
+cubone,104,4,65,50,50,95,40,50,35,ground,sprites\cubone.png,marowak,105,10,450,60,80,110,50,80,45,ground,sprites\marowak.png,10,30,15,10,30,10
+tyrogue,236,7,210,35,35,35,35,35,35,fighting,sprites\tyrogue.png,hitmonlee,106,15,498,50,120,53,35,110,87,fighting,sprites\hitmonlee.png,15,85,18,0,75,52
+tyrogue,236,7,210,35,35,35,35,35,35,fighting,sprites\tyrogue.png,hitmonchan,107,14,502,50,105,79,35,110,76,fighting,sprites\hitmonchan.png,15,70,44,0,75,41
+tyrogue,236,7,210,35,35,35,35,35,35,fighting,sprites\tyrogue.png,hitmontop,237,14,480,50,95,95,35,110,70,fighting,sprites\hitmontop.png,15,60,60,0,75,35
+lickitung,108,12,655,90,55,75,60,75,30,normal,sprites\lickitung.png,lickilicky,463,17,1400,110,85,95,80,95,50,normal,sprites\lickilicky.png,20,30,20,20,20,20
+koffing,109,6,10,40,65,95,60,45,35,poison,sprites\koffing.png,weezing,110,12,95,65,90,120,85,70,60,poison,sprites\weezing.png,25,25,25,25,25,25
+rhyhorn,111,10,1150,80,85,95,30,30,25,"ground, rock",sprites\rhyhorn.png,rhydon,112,19,1200,105,130,120,45,45,40,"ground, rock",sprites\rhydon.png,25,45,25,15,15,15
+rhydon,112,19,1200,105,130,120,45,45,40,"ground, rock",sprites\rhydon.png,rhyperior,464,24,2828,115,140,130,55,55,40,"ground, rock",sprites\rhyperior.png,10,10,10,10,10,0
+happiny,440,6,244,100,5,5,15,65,30,normal,sprites\happiny.png,chansey,113,11,346,250,5,5,35,105,50,normal,sprites\chansey.png,150,0,0,20,40,20
+chansey,113,11,346,250,5,5,35,105,50,normal,sprites\chansey.png,blissey,242,15,468,255,10,10,75,135,55,normal,sprites\blissey.png,5,5,5,40,30,5
+tangela,114,10,350,65,55,115,100,40,60,grass,sprites\tangela.png,tangrowth,465,20,1286,100,100,125,110,50,50,grass,sprites\tangrowth.png,35,45,10,10,10,-10
+horsea,116,4,80,30,40,70,70,25,60,water,sprites\horsea.png,seadra,117,12,250,55,65,95,95,45,85,water,sprites\seadra.png,25,25,25,25,20,25
+seadra,117,12,250,55,65,95,95,45,85,water,sprites\seadra.png,kingdra,230,18,1520,75,95,95,95,95,85,"water, dragon",sprites\kingdra.png,20,30,0,0,50,0
+goldeen,118,6,150,45,67,60,35,50,63,water,sprites\goldeen.png,seaking,119,13,390,80,92,65,65,80,68,water,sprites\seaking.png,35,25,5,30,30,5
+staryu,120,8,345,30,45,55,70,55,85,water,sprites\staryu.png,starmie,121,11,800,60,75,85,100,85,115,"water, psychic",sprites\starmie.png,30,30,30,30,30,30
+mime-jr,439,6,130,20,25,45,70,90,60,"psychic, fairy",sprites\mime-jr.png,mr-mime,122,13,545,40,45,65,100,120,90,"psychic, fairy",sprites\mr-mime.png,20,20,20,30,30,30
+mr-mime,122,13,545,40,45,65,100,120,90,"psychic, fairy",sprites\mr-mime.png,mr-rime,866,15,582,80,85,75,110,100,70,"ice, psychic",sprites\mr-rime.png,40,40,10,10,-20,-20
+scyther,123,15,560,70,110,80,55,80,105,"bug, flying",sprites\scyther.png,scizor,212,18,1180,70,130,100,55,80,65,"bug, steel",sprites\scizor.png,0,20,20,0,0,-40
+scyther,123,15,560,70,110,80,55,80,105,"bug, flying",sprites\scyther.png,kleavor,900,18,890,70,135,95,45,70,85,"bug, rock",sprites\kleavor.png,0,25,15,-10,-10,-20
+smoochum,238,4,60,45,30,15,85,65,65,"ice, psychic",sprites\smoochum.png,jynx,124,14,406,65,50,35,115,95,95,"ice, psychic",sprites\jynx.png,20,20,20,30,30,30
+elekid,239,6,235,45,63,37,65,55,95,electric,sprites\elekid.png,electabuzz,125,11,300,65,83,57,95,85,105,electric,sprites\electabuzz.png,20,20,20,30,30,10
+electabuzz,125,11,300,65,83,57,95,85,105,electric,sprites\electabuzz.png,electivire,466,18,1386,75,123,67,95,85,95,electric,sprites\electivire.png,10,40,10,0,0,-10
+magby,240,7,214,45,75,37,70,55,83,fire,sprites\magby.png,magmar,126,13,445,65,95,57,100,85,93,fire,sprites\magmar.png,20,20,20,30,30,10
+magmar,126,13,445,65,95,57,100,85,93,fire,sprites\magmar.png,magmortar,467,16,680,75,95,67,125,95,83,fire,sprites\magmortar.png,10,0,10,25,10,-10
+magikarp,129,9,100,20,10,55,15,20,80,water,sprites\magikarp.png,gyarados,130,65,2350,95,125,79,60,100,81,"water, flying",sprites\gyarados.png,75,115,24,45,80,1
+eevee,133,3,65,55,55,50,45,65,55,normal,sprites\eevee.png,vaporeon,134,10,290,130,65,60,110,95,65,water,sprites\vaporeon.png,75,10,10,65,30,10
+eevee,133,3,65,55,55,50,45,65,55,normal,sprites\eevee.png,jolteon,135,8,245,65,65,60,110,95,130,electric,sprites\jolteon.png,10,10,10,65,30,75
+eevee,133,3,65,55,55,50,45,65,55,normal,sprites\eevee.png,flareon,136,9,250,65,130,60,95,110,65,fire,sprites\flareon.png,10,75,10,50,45,10
+eevee,133,3,65,55,55,50,45,65,55,normal,sprites\eevee.png,espeon,196,9,265,65,65,60,130,95,110,psychic,sprites\espeon.png,10,10,10,85,30,55
+eevee,133,3,65,55,55,50,45,65,55,normal,sprites\eevee.png,umbreon,197,10,270,95,65,110,60,130,65,dark,sprites\umbreon.png,40,10,60,15,65,10
+eevee,133,3,65,55,55,50,45,65,55,normal,sprites\eevee.png,leafeon,470,10,255,65,110,130,60,65,95,grass,sprites\leafeon.png,10,55,80,15,0,40
+eevee,133,3,65,55,55,50,45,65,55,normal,sprites\eevee.png,glaceon,471,8,259,65,60,110,130,95,65,ice,sprites\glaceon.png,10,5,60,85,30,10
+eevee,133,3,65,55,55,50,45,65,55,normal,sprites\eevee.png,sylveon,700,10,235,95,65,65,110,130,60,fairy,sprites\sylveon.png,40,10,15,65,65,5
+porygon,137,8,365,65,60,70,85,75,40,normal,sprites\porygon.png,porygon2,233,6,325,85,80,90,105,95,60,normal,sprites\porygon2.png,20,20,20,20,20,20
+porygon2,233,6,325,85,80,90,105,95,60,normal,sprites\porygon2.png,porygon-z,474,9,340,85,80,70,135,75,90,normal,sprites\porygon-z.png,0,0,-20,30,-20,30
+omanyte,138,4,75,35,40,100,90,55,35,"rock, water",sprites\omanyte.png,omastar,139,10,350,70,60,125,115,70,55,"rock, water",sprites\omastar.png,35,20,25,25,15,20
+kabuto,140,5,115,30,80,90,55,45,55,"rock, water",sprites\kabuto.png,kabutops,141,13,405,60,115,105,65,70,80,"rock, water",sprites\kabutops.png,30,35,15,10,25,25
+munchlax,446,6,1050,135,85,40,40,85,5,normal,sprites\munchlax.png,snorlax,143,21,4600,160,110,65,65,110,30,normal,sprites\snorlax.png,25,25,25,25,25,25
+dratini,147,18,33,41,64,45,50,50,50,dragon,sprites\dratini.png,dragonair,148,40,165,61,84,65,70,70,70,dragon,sprites\dragonair.png,20,20,20,20,20,20
+dragonair,148,40,165,61,84,65,70,70,70,dragon,sprites\dragonair.png,dragonite,149,22,2100,91,134,95,100,100,80,"dragon, flying",sprites\dragonite.png,30,50,30,30,30,10
+chikorita,152,9,64,45,49,65,49,65,45,grass,sprites\chikorita.png,bayleef,153,12,158,60,62,80,63,80,60,grass,sprites\bayleef.png,15,13,15,14,15,15
+bayleef,153,12,158,60,62,80,63,80,60,grass,sprites\bayleef.png,meganium,154,18,1005,80,82,100,83,100,80,grass,sprites\meganium.png,20,20,20,20,20,20
+cyndaquil,155,5,79,39,52,43,60,50,65,fire,sprites\cyndaquil.png,quilava,156,9,190,58,64,58,80,65,80,fire,sprites\quilava.png,19,12,15,20,15,15
+quilava,156,9,190,58,64,58,80,65,80,fire,sprites\quilava.png,typhlosion,157,17,795,78,84,78,109,85,100,fire,sprites\typhlosion.png,20,20,20,29,20,20
+totodile,158,6,95,50,65,64,44,48,43,water,sprites\totodile.png,croconaw,159,11,250,65,80,80,59,63,58,water,sprites\croconaw.png,15,15,16,15,15,15
+croconaw,159,11,250,65,80,80,59,63,58,water,sprites\croconaw.png,feraligatr,160,23,888,85,105,100,79,83,78,water,sprites\feraligatr.png,20,25,20,20,20,20
+sentret,161,8,60,35,46,34,35,45,20,normal,sprites\sentret.png,furret,162,18,325,85,76,64,45,55,90,normal,sprites\furret.png,50,30,30,10,10,70
+hoothoot,163,7,212,60,30,30,36,56,50,"normal, flying",sprites\hoothoot.png,noctowl,164,16,408,100,50,50,86,96,70,"normal, flying",sprites\noctowl.png,40,20,20,50,40,20
+ledyba,165,10,108,40,20,30,40,80,55,"bug, flying",sprites\ledyba.png,ledian,166,14,356,55,35,50,55,110,85,"bug, flying",sprites\ledian.png,15,15,20,15,30,30
+spinarak,167,5,85,40,60,40,40,40,30,"bug, poison",sprites\spinarak.png,ariados,168,11,335,70,90,70,60,70,40,"bug, poison",sprites\ariados.png,30,30,30,20,30,10
+chinchou,170,5,120,75,38,38,56,56,67,"water, electric",sprites\chinchou.png,lanturn,171,12,225,125,58,58,76,76,67,"water, electric",sprites\lanturn.png,50,20,20,20,20,0
+togepi,175,3,15,35,20,65,40,65,20,fairy,sprites\togepi.png,togetic,176,6,32,55,40,85,80,105,40,"fairy, flying",sprites\togetic.png,20,20,20,40,40,20
+togetic,176,6,32,55,40,85,80,105,40,"fairy, flying",sprites\togetic.png,togekiss,468,15,380,85,50,95,120,115,80,"fairy, flying",sprites\togekiss.png,30,10,10,40,10,40
+natu,177,2,20,40,50,45,70,45,70,"psychic, flying",sprites\natu.png,xatu,178,15,150,65,75,70,95,70,95,"psychic, flying",sprites\xatu.png,25,25,25,25,25,25
+mareep,179,6,78,55,40,40,65,45,35,electric,sprites\mareep.png,flaaffy,180,8,133,70,55,55,80,60,45,electric,sprites\flaaffy.png,15,15,15,15,15,10
+flaaffy,180,8,133,70,55,55,80,60,45,electric,sprites\flaaffy.png,ampharos,181,14,615,90,75,85,115,90,55,electric,sprites\ampharos.png,20,20,30,35,30,10
+azurill,298,2,20,50,20,40,20,40,20,"normal, fairy",sprites\azurill.png,marill,183,4,85,70,20,50,20,50,40,"water, fairy",sprites\marill.png,20,0,10,0,10,20
+marill,183,4,85,70,20,50,20,50,40,"water, fairy",sprites\marill.png,azumarill,184,8,285,100,50,80,60,80,50,"water, fairy",sprites\azumarill.png,30,30,30,40,30,10
+bonsly,438,5,150,50,80,95,10,45,10,rock,sprites\bonsly.png,sudowoodo,185,12,380,70,100,115,30,65,30,rock,sprites\sudowoodo.png,20,20,20,20,20,20
+hoppip,187,4,5,35,35,40,35,55,50,"grass, flying",sprites\hoppip.png,skiploom,188,6,10,55,45,50,45,65,80,"grass, flying",sprites\skiploom.png,20,10,10,10,10,30
+skiploom,188,6,10,55,45,50,45,65,80,"grass, flying",sprites\skiploom.png,jumpluff,189,8,30,75,55,70,55,95,110,"grass, flying",sprites\jumpluff.png,20,10,20,10,30,30
+aipom,190,8,115,55,70,55,40,55,85,normal,sprites\aipom.png,ambipom,424,12,203,75,100,66,60,66,115,normal,sprites\ambipom.png,20,30,11,20,11,30
+sunkern,191,3,18,30,30,30,30,30,30,grass,sprites\sunkern.png,sunflora,192,8,85,75,75,55,105,85,30,grass,sprites\sunflora.png,45,45,25,75,55,0
+yanma,193,12,380,65,65,45,75,45,95,"bug, flying",sprites\yanma.png,yanmega,469,19,515,86,76,86,116,56,95,"bug, flying",sprites\yanmega.png,21,11,41,41,11,0
+wooper,194,4,85,55,45,45,25,25,15,"water, ground",sprites\wooper.png,quagsire,195,14,750,95,85,85,65,65,35,"water, ground",sprites\quagsire.png,40,40,40,40,40,20
+wooper,194,4,85,55,45,45,25,25,15,"water, ground",sprites\wooper.png,clodsire,980,18,2230,130,75,60,45,100,20,"poison, ground",sprites\clodsire.png,75,30,15,20,75,5
+murkrow,198,5,21,60,85,42,85,42,91,"dark, flying",sprites\murkrow.png,honchkrow,430,9,273,100,125,52,105,52,71,"dark, flying",sprites\honchkrow.png,40,40,10,20,10,-20
+misdreavus,200,7,10,60,60,60,85,85,85,ghost,sprites\misdreavus.png,mismagius,429,9,44,60,60,60,105,105,105,ghost,sprites\mismagius.png,0,0,0,20,20,20
+wynaut,360,6,140,95,23,48,23,48,23,psychic,sprites\wynaut.png,wobbuffet,202,13,285,190,33,58,33,58,33,psychic,sprites\wobbuffet.png,95,10,10,10,10,10
+girafarig,203,15,415,70,80,65,90,65,85,"normal, psychic",sprites\girafarig.png,farigiraf,981,32,1600,120,90,70,110,70,60,"normal, psychic",sprites\farigiraf.png,50,10,5,20,5,-25
+pineco,204,6,72,50,65,90,35,35,15,bug,sprites\pineco.png,forretress,205,12,1258,75,90,140,60,60,40,"bug, steel",sprites\forretress.png,25,25,50,25,25,25
+gligar,207,11,648,65,75,105,35,65,85,"ground, flying",sprites\gligar.png,gliscor,472,20,425,75,95,125,45,75,95,"ground, flying",sprites\gliscor.png,10,20,20,10,10,10
+snubbull,209,6,78,60,80,50,40,40,30,fairy,sprites\snubbull.png,granbull,210,14,487,90,120,75,60,60,45,fairy,sprites\granbull.png,30,40,25,20,20,15
+qwilfish,211,5,39,65,95,85,55,55,85,"water, poison",sprites\qwilfish.png,overqwil,904,25,605,85,115,95,65,65,85,"dark, poison",sprites\overqwil.png,20,20,10,10,10,0
+sneasel,215,9,280,55,95,55,35,75,115,"dark, ice",sprites\sneasel.png,weavile,461,11,340,70,120,65,45,85,125,"dark, ice",sprites\weavile.png,15,25,10,10,10,10
+sneasel,215,9,280,55,95,55,35,75,115,"dark, ice",sprites\sneasel.png,sneasler,903,13,430,80,130,60,40,80,120,"fighting, poison",sprites\sneasler.png,25,35,5,5,5,5
+teddiursa,216,6,88,60,80,50,50,50,40,normal,sprites\teddiursa.png,ursaring,217,18,1258,90,130,75,75,75,55,normal,sprites\ursaring.png,30,50,25,25,25,15
+ursaring,217,18,1258,90,130,75,75,75,55,normal,sprites\ursaring.png,ursaluna,901,24,2900,130,140,105,45,80,50,"ground, normal",sprites\ursaluna.png,40,10,30,-30,5,-5
+slugma,218,7,350,40,40,40,70,40,20,fire,sprites\slugma.png,magcargo,219,8,550,60,50,120,90,80,30,"fire, rock",sprites\magcargo.png,20,10,80,20,40,10
+swinub,220,4,65,50,50,40,30,30,50,"ice, ground",sprites\swinub.png,piloswine,221,11,558,100,100,80,60,60,50,"ice, ground",sprites\piloswine.png,50,50,40,30,30,0
+piloswine,221,11,558,100,100,80,60,60,50,"ice, ground",sprites\piloswine.png,mamoswine,473,25,2910,110,130,80,70,60,80,"ice, ground",sprites\mamoswine.png,10,30,0,10,0,30
+corsola,222,6,50,65,55,95,65,95,35,"water, rock",sprites\corsola.png,cursola,864,10,4,60,95,50,145,130,30,ghost,sprites\cursola.png,-5,40,-45,80,35,-5
+remoraid,223,6,120,35,65,35,65,35,65,water,sprites\remoraid.png,octillery,224,9,285,75,105,75,105,75,45,water,sprites\octillery.png,40,40,40,40,40,-20
+mantyke,458,10,650,45,20,50,60,120,50,"water, flying",sprites\mantyke.png,mantine,226,21,2200,85,40,70,80,140,70,"water, flying",sprites\mantine.png,40,20,20,20,20,20
+houndour,228,6,108,45,60,30,80,50,65,"dark, fire",sprites\houndour.png,houndoom,229,14,350,75,90,50,110,80,95,"dark, fire",sprites\houndoom.png,30,30,20,30,30,30
+phanpy,231,5,335,90,60,60,40,40,40,ground,sprites\phanpy.png,donphan,232,11,1200,90,120,120,60,60,50,ground,sprites\donphan.png,0,60,60,20,20,10
+stantler,234,14,712,73,95,62,85,65,85,normal,sprites\stantler.png,wyrdeer,899,18,951,103,105,72,105,75,65,"normal, psychic",sprites\wyrdeer.png,30,10,10,20,10,-20
+larvitar,246,6,720,50,64,50,45,50,41,"rock, ground",sprites\larvitar.png,pupitar,247,12,1520,70,84,70,65,70,51,"rock, ground",sprites\pupitar.png,20,20,20,20,20,10
+pupitar,247,12,1520,70,84,70,65,70,51,"rock, ground",sprites\pupitar.png,tyranitar,248,20,2020,100,134,110,95,100,61,"rock, dark",sprites\tyranitar.png,30,50,40,30,30,10
+treecko,252,5,50,40,45,35,65,55,70,grass,sprites\treecko.png,grovyle,253,9,216,50,65,45,85,65,95,grass,sprites\grovyle.png,10,20,10,20,10,25
+grovyle,253,9,216,50,65,45,85,65,95,grass,sprites\grovyle.png,sceptile,254,17,522,70,85,65,105,85,120,grass,sprites\sceptile.png,20,20,20,20,20,25
+torchic,255,4,25,45,60,40,70,50,45,fire,sprites\torchic.png,combusken,256,9,195,60,85,60,85,60,55,"fire, fighting",sprites\combusken.png,15,25,20,15,10,10
+combusken,256,9,195,60,85,60,85,60,55,"fire, fighting",sprites\combusken.png,blaziken,257,19,520,80,120,70,110,70,80,"fire, fighting",sprites\blaziken.png,20,35,10,25,10,25
+mudkip,258,4,76,50,70,50,50,50,40,water,sprites\mudkip.png,marshtomp,259,7,280,70,85,70,60,70,50,"water, ground",sprites\marshtomp.png,20,15,20,10,20,10
+marshtomp,259,7,280,70,85,70,60,70,50,"water, ground",sprites\marshtomp.png,swampert,260,15,819,100,110,90,85,90,60,"water, ground",sprites\swampert.png,30,25,20,25,20,10
+poochyena,261,5,136,35,55,35,30,30,35,dark,sprites\poochyena.png,mightyena,262,10,370,70,90,70,60,60,70,dark,sprites\mightyena.png,35,35,35,30,30,35
+zigzagoon,263,4,175,38,30,41,30,41,60,normal,sprites\zigzagoon.png,linoone,264,5,325,78,70,61,50,61,100,normal,sprites\linoone.png,40,40,20,20,20,40
+linoone,264,5,325,78,70,61,50,61,100,normal,sprites\linoone.png,obstagoon,862,16,460,93,90,101,60,81,95,"dark, normal",sprites\obstagoon.png,15,20,40,10,20,-5
+wurmple,265,3,36,45,45,35,20,30,20,bug,sprites\wurmple.png,silcoon,266,6,100,50,35,55,25,25,15,bug,sprites\silcoon.png,5,-10,20,5,-5,-5
+silcoon,266,6,100,50,35,55,25,25,15,bug,sprites\silcoon.png,beautifly,267,10,284,60,70,50,100,50,65,"bug, flying",sprites\beautifly.png,10,35,-5,75,25,50
+wurmple,265,3,36,45,45,35,20,30,20,bug,sprites\wurmple.png,cascoon,268,7,115,50,35,55,25,25,15,bug,sprites\cascoon.png,5,-10,20,5,-5,-5
+cascoon,268,7,115,50,35,55,25,25,15,bug,sprites\cascoon.png,dustox,269,12,316,60,50,70,50,90,65,"bug, poison",sprites\dustox.png,10,15,15,25,65,50
+lotad,270,5,26,40,30,30,40,50,30,"water, grass",sprites\lotad.png,lombre,271,12,325,60,50,50,60,70,50,"water, grass",sprites\lombre.png,20,20,20,20,20,20
+lombre,271,12,325,60,50,50,60,70,50,"water, grass",sprites\lombre.png,ludicolo,272,15,550,80,70,70,90,100,70,"water, grass",sprites\ludicolo.png,20,20,20,30,30,20
+seedot,273,5,40,40,40,50,30,30,30,grass,sprites\seedot.png,nuzleaf,274,10,280,70,70,40,60,40,60,"grass, dark",sprites\nuzleaf.png,30,30,-10,30,10,30
+nuzleaf,274,10,280,70,70,40,60,40,60,"grass, dark",sprites\nuzleaf.png,shiftry,275,13,596,90,100,60,90,60,80,"grass, dark",sprites\shiftry.png,20,30,20,30,20,20
+taillow,276,3,23,40,55,30,30,30,85,"normal, flying",sprites\taillow.png,swellow,277,7,198,60,85,60,75,50,125,"normal, flying",sprites\swellow.png,20,30,30,45,20,40
+wingull,278,6,95,40,30,30,55,30,85,"water, flying",sprites\wingull.png,pelipper,279,12,280,60,50,100,95,70,65,"water, flying",sprites\pelipper.png,20,20,70,40,40,-20
+ralts,280,4,66,28,25,25,45,35,40,"psychic, fairy",sprites\ralts.png,kirlia,281,8,202,38,35,35,65,55,50,"psychic, fairy",sprites\kirlia.png,10,10,10,20,20,10
+kirlia,281,8,202,38,35,35,65,55,50,"psychic, fairy",sprites\kirlia.png,gardevoir,282,16,484,68,65,65,125,115,80,"psychic, fairy",sprites\gardevoir.png,30,30,30,60,60,30
+kirlia,281,8,202,38,35,35,65,55,50,"psychic, fairy",sprites\kirlia.png,gallade,475,16,520,68,125,65,65,115,80,"psychic, fighting",sprites\gallade.png,30,90,30,0,60,30
+surskit,283,5,17,40,30,32,50,52,65,"bug, water",sprites\surskit.png,masquerain,284,8,36,70,60,62,100,82,80,"bug, flying",sprites\masquerain.png,30,30,30,50,30,15
+shroomish,285,4,45,60,40,60,40,60,35,grass,sprites\shroomish.png,breloom,286,12,392,60,130,80,60,60,70,"grass, fighting",sprites\breloom.png,0,90,20,20,0,35
+slakoth,287,8,240,60,60,60,35,35,30,normal,sprites\slakoth.png,vigoroth,288,14,465,80,80,80,55,55,90,normal,sprites\vigoroth.png,20,20,20,20,20,60
+vigoroth,288,14,465,80,80,80,55,55,90,normal,sprites\vigoroth.png,slaking,289,20,1305,150,160,100,95,65,100,normal,sprites\slaking.png,70,80,20,40,10,10
+nincada,290,5,55,31,45,90,30,30,40,"bug, ground",sprites\nincada.png,ninjask,291,8,120,61,90,45,50,50,160,"bug, flying",sprites\ninjask.png,30,45,-45,20,20,120
+nincada,290,5,55,31,45,90,30,30,40,"bug, ground",sprites\nincada.png,shedinja,292,8,12,1,90,45,30,30,40,"bug, ghost",sprites\shedinja.png,-30,45,-45,0,0,0
+whismur,293,6,163,64,51,23,51,23,28,normal,sprites\whismur.png,loudred,294,10,405,84,71,43,71,43,48,normal,sprites\loudred.png,20,20,20,20,20,20
+loudred,294,10,405,84,71,43,71,43,48,normal,sprites\loudred.png,exploud,295,15,840,104,91,63,91,73,68,normal,sprites\exploud.png,20,20,20,20,30,20
+makuhita,296,10,864,72,60,30,20,30,25,fighting,sprites\makuhita.png,hariyama,297,23,2538,144,120,60,40,60,50,fighting,sprites\hariyama.png,72,60,30,20,30,25
+nosepass,299,10,970,30,45,135,45,90,30,rock,sprites\nosepass.png,probopass,476,14,3400,60,55,145,75,150,40,"rock, steel",sprites\probopass.png,30,10,10,30,60,10
+skitty,300,6,110,50,45,45,35,35,50,normal,sprites\skitty.png,delcatty,301,11,326,70,65,65,55,55,90,normal,sprites\delcatty.png,20,20,20,20,20,40
+aron,304,4,600,50,70,100,40,40,30,"steel, rock",sprites\aron.png,lairon,305,9,1200,60,90,140,50,50,40,"steel, rock",sprites\lairon.png,10,20,40,10,10,10
+lairon,305,9,1200,60,90,140,50,50,40,"steel, rock",sprites\lairon.png,aggron,306,21,3600,70,110,180,60,60,50,"steel, rock",sprites\aggron.png,10,20,40,10,10,10
+meditite,307,6,112,30,40,55,40,55,60,"fighting, psychic",sprites\meditite.png,medicham,308,13,315,60,60,75,60,75,80,"fighting, psychic",sprites\medicham.png,30,20,20,20,20,20
+electrike,309,6,152,40,45,40,65,40,65,electric,sprites\electrike.png,manectric,310,15,402,70,75,60,105,60,105,electric,sprites\manectric.png,30,30,20,40,20,40
+budew,406,2,12,40,30,35,50,70,55,"grass, poison",sprites\budew.png,roselia,315,3,20,50,60,45,100,80,65,"grass, poison",sprites\roselia.png,10,30,10,50,10,10
+roselia,315,3,20,50,60,45,100,80,65,"grass, poison",sprites\roselia.png,roserade,407,9,145,60,70,65,125,105,90,"grass, poison",sprites\roserade.png,10,10,20,25,25,25
+gulpin,316,4,103,70,43,53,43,53,40,poison,sprites\gulpin.png,swalot,317,17,800,100,73,83,73,83,55,poison,sprites\swalot.png,30,30,30,30,30,15
+carvanha,318,8,208,45,90,20,65,20,65,"water, dark",sprites\carvanha.png,sharpedo,319,18,888,70,120,40,95,40,95,"water, dark",sprites\sharpedo.png,25,30,20,30,20,30
+wailmer,320,20,1300,130,70,35,70,35,60,water,sprites\wailmer.png,wailord,321,145,3980,170,90,45,90,45,60,water,sprites\wailord.png,40,20,10,20,10,0
+numel,322,7,240,60,60,40,65,45,35,"fire, ground",sprites\numel.png,camerupt,323,19,2200,70,100,70,105,75,40,"fire, ground",sprites\camerupt.png,10,40,30,40,30,5
+spoink,325,7,306,60,25,35,70,80,60,psychic,sprites\spoink.png,grumpig,326,9,715,80,45,65,90,110,80,psychic,sprites\grumpig.png,20,20,30,20,30,20
+trapinch,328,7,150,45,100,45,45,45,10,ground,sprites\trapinch.png,vibrava,329,11,153,50,70,50,50,50,70,"ground, dragon",sprites\vibrava.png,5,-30,5,5,5,60
+vibrava,329,11,153,50,70,50,50,50,70,"ground, dragon",sprites\vibrava.png,flygon,330,20,820,80,100,80,80,80,100,"ground, dragon",sprites\flygon.png,30,30,30,30,30,30
+cacnea,331,4,513,50,85,40,85,40,35,grass,sprites\cacnea.png,cacturne,332,13,774,70,115,60,115,60,55,"grass, dark",sprites\cacturne.png,20,30,20,30,20,20
+swablu,333,4,12,45,40,60,40,75,50,"normal, flying",sprites\swablu.png,altaria,334,11,206,75,70,90,70,105,80,"dragon, flying",sprites\altaria.png,30,30,30,30,30,30
+barboach,339,4,19,50,48,43,46,41,60,"water, ground",sprites\barboach.png,whiscash,340,9,236,110,78,73,76,71,60,"water, ground",sprites\whiscash.png,60,30,30,30,30,0
+corphish,341,6,115,43,80,65,50,35,35,water,sprites\corphish.png,crawdaunt,342,11,328,63,120,85,90,55,55,"water, dark",sprites\crawdaunt.png,20,40,20,40,20,20
+baltoy,343,5,215,40,40,55,40,70,55,"ground, psychic",sprites\baltoy.png,claydol,344,15,1080,60,70,105,70,120,75,"ground, psychic",sprites\claydol.png,20,30,50,30,50,20
+lileep,345,10,238,66,41,77,61,87,23,"rock, grass",sprites\lileep.png,cradily,346,15,604,86,81,97,81,107,43,"rock, grass",sprites\cradily.png,20,40,20,20,20,20
+anorith,347,7,125,45,95,50,40,50,75,"rock, bug",sprites\anorith.png,armaldo,348,15,682,75,125,100,70,80,45,"rock, bug",sprites\armaldo.png,30,30,50,30,30,-30
+feebas,349,6,74,20,15,20,10,55,80,water,sprites\feebas.png,milotic,350,62,1620,95,60,79,100,125,81,water,sprites\milotic.png,75,45,59,90,70,1
+shuppet,353,6,23,44,75,35,63,33,45,ghost,sprites\shuppet.png,banette,354,11,125,64,115,65,83,63,65,ghost,sprites\banette.png,20,40,30,20,30,20
+duskull,355,8,150,20,40,90,30,90,25,ghost,sprites\duskull.png,dusclops,356,16,306,40,70,130,60,130,25,ghost,sprites\dusclops.png,20,30,40,30,40,0
+dusclops,356,16,306,40,70,130,60,130,25,ghost,sprites\dusclops.png,dusknoir,477,22,1066,45,100,135,65,135,45,ghost,sprites\dusknoir.png,5,30,5,5,5,20
+chingling,433,2,6,45,30,50,65,50,45,psychic,sprites\chingling.png,chimecho,358,6,10,75,50,80,95,90,65,psychic,sprites\chimecho.png,30,20,30,30,40,20
+snorunt,361,7,168,50,50,50,50,50,50,ice,sprites\snorunt.png,glalie,362,15,2565,80,80,80,80,80,80,ice,sprites\glalie.png,30,30,30,30,30,30
+snorunt,361,7,168,50,50,50,50,50,50,ice,sprites\snorunt.png,froslass,478,13,266,70,80,70,80,70,110,"ice, ghost",sprites\froslass.png,20,30,20,30,20,60
+spheal,363,8,395,70,40,50,55,50,25,"ice, water",sprites\spheal.png,sealeo,364,11,876,90,60,70,75,70,45,"ice, water",sprites\sealeo.png,20,20,20,20,20,20
+sealeo,364,11,876,90,60,70,75,70,45,"ice, water",sprites\sealeo.png,walrein,365,14,1506,110,80,90,95,90,65,"ice, water",sprites\walrein.png,20,20,20,20,20,20
+clamperl,366,4,525,35,64,85,74,55,32,water,sprites\clamperl.png,huntail,367,17,270,55,104,105,94,75,52,water,sprites\huntail.png,20,40,20,20,20,20
+clamperl,366,4,525,35,64,85,74,55,32,water,sprites\clamperl.png,gorebyss,368,18,226,55,84,105,114,75,52,water,sprites\gorebyss.png,20,20,20,40,20,20
+bagon,371,6,421,45,75,60,40,30,50,dragon,sprites\bagon.png,shelgon,372,11,1105,65,95,100,60,50,50,dragon,sprites\shelgon.png,20,20,40,20,20,0
+shelgon,372,11,1105,65,95,100,60,50,50,dragon,sprites\shelgon.png,salamence,373,15,1026,95,135,80,110,80,100,"dragon, flying",sprites\salamence.png,30,40,-20,50,30,50
+beldum,374,6,952,40,55,80,35,60,30,"steel, psychic",sprites\beldum.png,metang,375,12,2025,60,75,100,55,80,50,"steel, psychic",sprites\metang.png,20,20,20,20,20,20
+metang,375,12,2025,60,75,100,55,80,50,"steel, psychic",sprites\metang.png,metagross,376,16,5500,80,135,130,95,90,70,"steel, psychic",sprites\metagross.png,20,60,30,40,10,20
+turtwig,387,4,102,55,68,64,45,55,31,grass,sprites\turtwig.png,grotle,388,11,970,75,89,85,55,65,36,grass,sprites\grotle.png,20,21,21,10,10,5
+grotle,388,11,970,75,89,85,55,65,36,grass,sprites\grotle.png,torterra,389,22,3100,95,109,105,75,85,56,"grass, ground",sprites\torterra.png,20,20,20,20,20,20
+chimchar,390,5,62,44,58,44,58,44,61,fire,sprites\chimchar.png,monferno,391,9,220,64,78,52,78,52,81,"fire, fighting",sprites\monferno.png,20,20,8,20,8,20
+monferno,391,9,220,64,78,52,78,52,81,"fire, fighting",sprites\monferno.png,infernape,392,12,550,76,104,71,104,71,108,"fire, fighting",sprites\infernape.png,12,26,19,26,19,27
+piplup,393,4,52,53,51,53,61,56,40,water,sprites\piplup.png,prinplup,394,8,230,64,66,68,81,76,50,water,sprites\prinplup.png,11,15,15,20,20,10
+prinplup,394,8,230,64,66,68,81,76,50,water,sprites\prinplup.png,empoleon,395,17,845,84,86,88,111,101,60,"water, steel",sprites\empoleon.png,20,20,20,30,25,10
+starly,396,3,20,40,55,30,30,30,60,"normal, flying",sprites\starly.png,staravia,397,6,155,55,75,50,40,40,80,"normal, flying",sprites\staravia.png,15,20,20,10,10,20
+staravia,397,6,155,55,75,50,40,40,80,"normal, flying",sprites\staravia.png,staraptor,398,12,249,85,120,70,50,60,100,"normal, flying",sprites\staraptor.png,30,45,20,10,20,20
+bidoof,399,5,200,59,45,40,35,40,31,normal,sprites\bidoof.png,bibarel,400,10,315,79,85,60,55,60,71,"normal, water",sprites\bibarel.png,20,40,20,20,20,40
+kricketot,401,3,22,37,25,41,25,41,25,bug,sprites\kricketot.png,kricketune,402,10,255,77,85,51,55,51,65,bug,sprites\kricketune.png,40,60,10,30,10,40
+shinx,403,5,95,45,65,34,40,34,45,electric,sprites\shinx.png,luxio,404,9,305,60,85,49,60,49,60,electric,sprites\luxio.png,15,20,15,20,15,15
+luxio,404,9,305,60,85,49,60,49,60,electric,sprites\luxio.png,luxray,405,14,420,80,120,79,95,79,70,electric,sprites\luxray.png,20,35,30,35,30,10
+cranidos,408,9,315,67,125,40,30,30,58,rock,sprites\cranidos.png,rampardos,409,16,1025,97,165,60,65,50,58,rock,sprites\rampardos.png,30,40,20,35,20,0
+shieldon,410,5,570,30,42,118,42,88,30,"rock, steel",sprites\shieldon.png,bastiodon,411,13,1495,60,52,168,47,138,30,"rock, steel",sprites\bastiodon.png,30,10,50,5,50,0
+burmy,412,2,34,40,29,45,29,45,36,bug,sprites\burmy.png,mothim,414,9,233,70,94,50,94,50,66,"bug, flying",sprites\mothim.png,30,65,5,65,5,30
+combee,415,3,55,30,30,42,30,42,70,"bug, flying",sprites\combee.png,vespiquen,416,12,385,70,80,102,80,102,40,"bug, flying",sprites\vespiquen.png,40,50,60,50,60,-30
+buizel,418,7,295,55,65,35,60,30,85,water,sprites\buizel.png,floatzel,419,11,335,85,105,55,85,50,115,water,sprites\floatzel.png,30,40,20,25,20,30
+cherubi,420,4,33,45,35,45,62,53,35,grass,sprites\cherubi.png,cherrim,421,5,93,70,60,70,87,78,85,grass,sprites\cherrim.png,25,25,25,25,25,50
+shellos,422,3,63,76,48,48,57,62,34,water,sprites\shellos.png,gastrodon,423,9,299,111,83,68,92,82,39,"water, ground",sprites\gastrodon.png,35,35,20,35,20,5
+drifloon,425,4,12,90,50,34,60,44,70,"ghost, flying",sprites\drifloon.png,drifblim,426,12,150,150,80,44,90,54,80,"ghost, flying",sprites\drifblim.png,60,30,10,30,10,10
+buneary,427,4,55,55,66,44,44,56,85,normal,sprites\buneary.png,lopunny,428,12,333,65,76,84,54,96,105,normal,sprites\lopunny.png,10,10,40,10,40,20
+glameow,431,5,39,49,55,42,42,37,85,normal,sprites\glameow.png,purugly,432,10,438,71,82,64,64,59,112,normal,sprites\purugly.png,22,27,22,22,22,27
+stunky,434,4,192,63,63,47,41,41,74,"poison, dark",sprites\stunky.png,skuntank,435,10,380,103,93,67,71,61,84,"poison, dark",sprites\skuntank.png,40,30,20,30,20,10
+bronzor,436,5,605,57,24,86,24,86,23,"steel, psychic",sprites\bronzor.png,bronzong,437,13,1870,67,89,116,79,116,33,"steel, psychic",sprites\bronzong.png,10,65,30,55,30,10
+gible,443,7,205,58,70,45,40,45,42,"dragon, ground",sprites\gible.png,gabite,444,14,560,68,90,65,50,55,82,"dragon, ground",sprites\gabite.png,10,20,20,10,10,40
+gabite,444,14,560,68,90,65,50,55,82,"dragon, ground",sprites\gabite.png,garchomp,445,19,950,108,130,95,80,85,102,"dragon, ground",sprites\garchomp.png,40,40,30,30,30,20
+riolu,447,7,202,40,70,40,35,40,60,fighting,sprites\riolu.png,lucario,448,12,540,70,110,70,115,70,90,"fighting, steel",sprites\lucario.png,30,40,30,80,30,30
+hippopotas,449,8,495,68,72,78,38,42,32,ground,sprites\hippopotas.png,hippowdon,450,20,3000,108,112,118,68,72,47,ground,sprites\hippowdon.png,40,40,40,30,30,15
+skorupi,451,8,120,40,50,90,30,55,65,"poison, bug",sprites\skorupi.png,drapion,452,13,615,70,90,110,60,75,95,"poison, dark",sprites\drapion.png,30,40,20,30,20,30
+croagunk,453,7,230,48,61,40,61,40,50,"poison, fighting",sprites\croagunk.png,toxicroak,454,13,444,83,106,65,86,65,85,"poison, fighting",sprites\toxicroak.png,35,45,25,25,25,35
+finneon,456,4,70,49,49,56,49,61,66,water,sprites\finneon.png,lumineon,457,12,240,69,69,76,69,86,91,water,sprites\lumineon.png,20,20,20,20,25,25
+snover,459,10,505,60,62,50,62,60,40,"grass, ice",sprites\snover.png,abomasnow,460,22,1355,90,92,75,92,85,60,"grass, ice",sprites\abomasnow.png,30,30,25,30,25,20
+phione,489,4,31,80,80,80,80,80,80,water,sprites\phione.png,manaphy,490,3,14,100,100,100,100,100,100,water,sprites\manaphy.png,20,20,20,20,20,20
+snivy,495,6,81,45,45,55,45,55,63,grass,sprites\snivy.png,servine,496,8,160,60,60,75,60,75,83,grass,sprites\servine.png,15,15,20,15,20,20
+servine,496,8,160,60,60,75,60,75,83,grass,sprites\servine.png,serperior,497,33,630,75,75,95,75,95,113,grass,sprites\serperior.png,15,15,20,15,20,30
+tepig,498,5,99,65,63,45,45,45,45,fire,sprites\tepig.png,pignite,499,10,555,90,93,55,70,55,55,"fire, fighting",sprites\pignite.png,25,30,10,25,10,10
+pignite,499,10,555,90,93,55,70,55,55,"fire, fighting",sprites\pignite.png,emboar,500,16,1500,110,123,65,100,65,65,"fire, fighting",sprites\emboar.png,20,30,10,30,10,10
+oshawott,501,5,59,55,55,45,63,45,45,water,sprites\oshawott.png,dewott,502,8,245,75,75,60,83,60,60,water,sprites\dewott.png,20,20,15,20,15,15
+dewott,502,8,245,75,75,60,83,60,60,water,sprites\dewott.png,samurott,503,15,946,95,100,85,108,70,70,water,sprites\samurott.png,20,25,25,25,10,10
+patrat,504,5,116,45,55,39,35,39,42,normal,sprites\patrat.png,watchog,505,11,270,60,85,69,60,69,77,normal,sprites\watchog.png,15,30,30,25,30,35
+lillipup,506,4,41,45,60,45,25,45,55,normal,sprites\lillipup.png,herdier,507,9,147,65,80,65,35,65,60,normal,sprites\herdier.png,20,20,20,10,20,5
+herdier,507,9,147,65,80,65,35,65,60,normal,sprites\herdier.png,stoutland,508,12,610,85,110,90,45,90,80,normal,sprites\stoutland.png,20,30,25,10,25,20
+purrloin,509,4,101,41,50,37,50,37,66,dark,sprites\purrloin.png,liepard,510,11,375,64,88,50,88,50,106,dark,sprites\liepard.png,23,38,13,38,13,40
+pansage,511,6,105,50,53,48,53,48,64,grass,sprites\pansage.png,simisage,512,11,305,75,98,63,98,63,101,grass,sprites\simisage.png,25,45,15,45,15,37
+pansear,513,6,110,50,53,48,53,48,64,fire,sprites\pansear.png,simisear,514,10,280,75,98,63,98,63,101,fire,sprites\simisear.png,25,45,15,45,15,37
+panpour,515,6,135,50,53,48,53,48,64,water,sprites\panpour.png,simipour,516,10,290,75,98,63,98,63,101,water,sprites\simipour.png,25,45,15,45,15,37
+munna,517,6,233,76,25,45,67,55,24,psychic,sprites\munna.png,musharna,518,11,605,116,55,85,107,95,29,psychic,sprites\musharna.png,40,30,40,40,40,5
+pidove,519,3,21,50,55,50,36,30,43,"normal, flying",sprites\pidove.png,tranquill,520,6,150,62,77,62,50,42,65,"normal, flying",sprites\tranquill.png,12,22,12,14,12,22
+tranquill,520,6,150,62,77,62,50,42,65,"normal, flying",sprites\tranquill.png,unfezant,521,12,290,80,115,80,65,55,93,"normal, flying",sprites\unfezant.png,18,38,18,15,13,28
+blitzle,522,8,298,45,60,32,50,32,76,electric,sprites\blitzle.png,zebstrika,523,16,795,75,100,63,80,63,116,electric,sprites\zebstrika.png,30,40,31,30,31,40
+roggenrola,524,4,180,55,75,85,25,25,15,rock,sprites\roggenrola.png,boldore,525,9,1020,70,105,105,50,40,20,rock,sprites\boldore.png,15,30,20,25,15,5
+boldore,525,9,1020,70,105,105,50,40,20,rock,sprites\boldore.png,gigalith,526,17,2600,85,135,130,60,80,25,rock,sprites\gigalith.png,15,30,25,10,40,5
+woobat,527,4,21,65,45,43,55,43,72,"psychic, flying",sprites\woobat.png,swoobat,528,9,105,67,57,55,77,55,114,"psychic, flying",sprites\swoobat.png,2,12,12,22,12,42
+drilbur,529,3,85,60,85,40,30,45,68,ground,sprites\drilbur.png,excadrill,530,7,404,110,135,60,50,65,88,"ground, steel",sprites\excadrill.png,50,50,20,20,20,20
+timburr,532,6,125,75,80,55,25,35,35,fighting,sprites\timburr.png,gurdurr,533,12,400,85,105,85,40,50,40,fighting,sprites\gurdurr.png,10,25,30,15,15,5
+gurdurr,533,12,400,85,105,85,40,50,40,fighting,sprites\gurdurr.png,conkeldurr,534,14,870,105,140,95,55,65,45,fighting,sprites\conkeldurr.png,20,35,10,15,15,5
+tympole,535,5,45,50,50,40,50,40,64,water,sprites\tympole.png,palpitoad,536,8,170,75,65,55,65,55,69,"water, ground",sprites\palpitoad.png,25,15,15,15,15,5
+palpitoad,536,8,170,75,65,55,65,55,69,"water, ground",sprites\palpitoad.png,seismitoad,537,15,620,105,95,75,85,75,74,"water, ground",sprites\seismitoad.png,30,30,20,20,20,5
+sewaddle,540,3,25,45,53,70,40,60,42,"bug, grass",sprites\sewaddle.png,swadloon,541,5,73,55,63,90,50,80,42,"bug, grass",sprites\swadloon.png,10,10,20,10,20,0
+swadloon,541,5,73,55,63,90,50,80,42,"bug, grass",sprites\swadloon.png,leavanny,542,12,205,75,103,80,70,80,92,"bug, grass",sprites\leavanny.png,20,40,-10,20,0,50
+venipede,543,4,53,30,45,59,30,39,57,"bug, poison",sprites\venipede.png,whirlipede,544,12,585,40,55,99,40,79,47,"bug, poison",sprites\whirlipede.png,10,10,40,10,40,-10
+whirlipede,544,12,585,40,55,99,40,79,47,"bug, poison",sprites\whirlipede.png,scolipede,545,25,2005,60,100,89,55,69,112,"bug, poison",sprites\scolipede.png,20,45,-10,15,-10,65
+cottonee,546,3,6,40,27,60,37,50,66,"grass, fairy",sprites\cottonee.png,whimsicott,547,7,66,60,67,85,77,75,116,"grass, fairy",sprites\whimsicott.png,20,40,25,40,25,50
+petilil,548,5,66,45,35,50,70,50,30,grass,sprites\petilil.png,lilligant,549,11,163,70,60,75,110,75,90,grass,sprites\lilligant.png,25,25,25,40,25,60
+sandile,551,7,152,50,72,35,35,35,65,"ground, dark",sprites\sandile.png,krokorok,552,10,334,60,82,45,45,45,74,"ground, dark",sprites\krokorok.png,10,10,10,10,10,9
+krokorok,552,10,334,60,82,45,45,45,74,"ground, dark",sprites\krokorok.png,krookodile,553,15,963,95,117,80,65,70,92,"ground, dark",sprites\krookodile.png,35,35,35,20,25,18
+dwebble,557,3,145,50,65,85,35,35,55,"bug, rock",sprites\dwebble.png,crustle,558,14,2000,70,105,125,65,75,45,"bug, rock",sprites\crustle.png,20,40,40,30,40,-10
+scraggy,559,6,118,50,75,70,35,70,48,"dark, fighting",sprites\scraggy.png,scrafty,560,11,300,65,90,115,45,115,58,"dark, fighting",sprites\scrafty.png,15,15,45,10,45,10
+yamask,562,5,15,38,30,85,55,65,30,ghost,sprites\yamask.png,cofagrigus,563,17,765,58,50,145,95,105,30,ghost,sprites\cofagrigus.png,20,20,60,40,40,0
+yamask,562,5,15,38,30,85,55,65,30,ghost,sprites\yamask.png,runerigus,867,16,666,58,95,145,50,105,30,"ground, ghost",sprites\runerigus.png,20,65,60,-5,40,0
+tirtouga,564,7,165,54,78,103,53,45,22,"water, rock",sprites\tirtouga.png,carracosta,565,12,810,74,108,133,83,65,32,"water, rock",sprites\carracosta.png,20,30,30,30,20,10
+archen,566,5,95,55,112,45,74,45,70,"rock, flying",sprites\archen.png,archeops,567,14,320,75,140,65,112,65,110,"rock, flying",sprites\archeops.png,20,28,20,38,20,40
+trubbish,568,6,310,50,50,62,40,62,65,poison,sprites\trubbish.png,garbodor,569,19,1073,80,95,82,60,82,75,poison,sprites\garbodor.png,30,45,20,20,20,10
+zorua,570,7,125,40,65,40,80,40,65,dark,sprites\zorua.png,zoroark,571,16,811,60,105,60,120,60,105,dark,sprites\zoroark.png,20,40,20,40,20,40
+minccino,572,4,58,55,50,40,40,40,75,normal,sprites\minccino.png,cinccino,573,5,75,75,95,60,65,60,115,normal,sprites\cinccino.png,20,45,20,25,20,40
+gothita,574,4,58,45,30,50,55,65,45,psychic,sprites\gothita.png,gothorita,575,7,180,60,45,70,75,85,55,psychic,sprites\gothorita.png,15,15,20,20,20,10
+gothorita,575,7,180,60,45,70,75,85,55,psychic,sprites\gothorita.png,gothitelle,576,15,440,70,55,95,95,110,65,psychic,sprites\gothitelle.png,10,10,25,20,25,10
+solosis,577,3,10,45,30,40,105,50,20,psychic,sprites\solosis.png,duosion,578,6,80,65,40,50,125,60,30,psychic,sprites\duosion.png,20,10,10,20,10,10
+duosion,578,6,80,65,40,50,125,60,30,psychic,sprites\duosion.png,reuniclus,579,10,201,110,65,75,125,85,30,psychic,sprites\reuniclus.png,45,25,25,0,25,0
+ducklett,580,5,55,62,44,50,44,50,55,"water, flying",sprites\ducklett.png,swanna,581,13,242,75,87,63,87,63,98,"water, flying",sprites\swanna.png,13,43,13,43,13,43
+vanillite,582,4,57,36,50,50,65,60,44,ice,sprites\vanillite.png,vanillish,583,11,410,51,65,65,80,75,59,ice,sprites\vanillish.png,15,15,15,15,15,15
+vanillish,583,11,410,51,65,65,80,75,59,ice,sprites\vanillish.png,vanilluxe,584,13,575,71,95,85,110,95,79,ice,sprites\vanilluxe.png,20,30,20,30,20,20
+deerling,585,6,195,60,60,50,40,50,75,"normal, grass",sprites\deerling.png,sawsbuck,586,19,925,80,100,70,60,70,95,"normal, grass",sprites\sawsbuck.png,20,40,20,20,20,20
+karrablast,588,5,59,50,75,45,40,45,60,bug,sprites\karrablast.png,escavalier,589,10,330,70,135,105,60,105,20,"bug, steel",sprites\escavalier.png,20,60,60,20,60,-40
+foongus,590,2,10,69,55,45,55,55,15,"grass, poison",sprites\foongus.png,amoonguss,591,6,105,114,85,70,85,80,30,"grass, poison",sprites\amoonguss.png,45,30,25,30,25,15
+frillish,592,12,330,55,40,50,65,85,40,"water, ghost",sprites\frillish.png,jellicent,593,22,1350,100,60,70,85,105,60,"water, ghost",sprites\jellicent.png,45,20,20,20,20,20
+joltik,595,1,6,50,47,50,57,50,65,"bug, electric",sprites\joltik.png,galvantula,596,8,143,70,77,60,97,60,108,"bug, electric",sprites\galvantula.png,20,30,10,40,10,43
+ferroseed,597,6,188,44,50,91,24,86,10,"grass, steel",sprites\ferroseed.png,ferrothorn,598,10,1100,74,94,131,54,116,20,"grass, steel",sprites\ferrothorn.png,30,44,40,30,30,10
+klink,599,3,210,40,55,70,45,60,30,steel,sprites\klink.png,klang,600,6,510,60,80,95,70,85,50,steel,sprites\klang.png,20,25,25,25,25,20
+klang,600,6,510,60,80,95,70,85,50,steel,sprites\klang.png,klinklang,601,6,810,60,100,115,70,85,90,steel,sprites\klinklang.png,0,20,20,0,0,40
+tynamo,602,2,3,35,55,40,45,40,60,electric,sprites\tynamo.png,eelektrik,603,12,220,65,85,70,75,70,40,electric,sprites\eelektrik.png,30,30,30,30,30,-20
+eelektrik,603,12,220,65,85,70,75,70,40,electric,sprites\eelektrik.png,eelektross,604,21,805,85,115,80,105,80,50,electric,sprites\eelektross.png,20,30,10,30,10,10
+elgyem,605,5,90,55,55,55,85,55,30,psychic,sprites\elgyem.png,beheeyem,606,10,345,75,75,75,125,95,40,psychic,sprites\beheeyem.png,20,20,20,40,40,10
+litwick,607,3,31,50,30,55,65,55,20,"ghost, fire",sprites\litwick.png,lampent,608,6,130,60,40,60,95,60,55,"ghost, fire",sprites\lampent.png,10,10,5,30,5,35
+lampent,608,6,130,60,40,60,95,60,55,"ghost, fire",sprites\lampent.png,chandelure,609,10,343,60,55,90,145,90,80,"ghost, fire",sprites\chandelure.png,0,15,30,50,30,25
+axew,610,6,180,46,87,60,30,40,57,dragon,sprites\axew.png,fraxure,611,10,360,66,117,70,40,50,67,dragon,sprites\fraxure.png,20,30,10,10,10,10
+fraxure,611,10,360,66,117,70,40,50,67,dragon,sprites\fraxure.png,haxorus,612,18,1055,76,147,90,60,70,97,dragon,sprites\haxorus.png,10,30,20,20,20,30
+cubchoo,613,5,85,55,70,40,60,40,40,ice,sprites\cubchoo.png,beartic,614,26,2600,95,130,80,70,80,50,ice,sprites\beartic.png,40,60,40,10,40,10
+shelmet,616,4,77,50,40,85,40,65,25,bug,sprites\shelmet.png,accelgor,617,8,253,80,70,40,100,60,145,bug,sprites\accelgor.png,30,30,-45,60,-5,120
+mienfoo,619,9,200,45,85,50,55,50,65,fighting,sprites\mienfoo.png,mienshao,620,14,355,65,125,60,95,60,105,fighting,sprites\mienshao.png,20,40,10,40,10,40
+golett,622,10,920,59,74,50,35,50,35,"ground, ghost",sprites\golett.png,golurk,623,28,3300,89,124,80,55,80,55,"ground, ghost",sprites\golurk.png,30,50,30,20,30,20
+pawniard,624,5,102,45,85,70,40,40,60,"dark, steel",sprites\pawniard.png,bisharp,625,16,700,65,125,100,60,70,70,"dark, steel",sprites\bisharp.png,20,40,30,20,30,10
+bisharp,625,16,700,65,125,100,60,70,70,"dark, steel",sprites\bisharp.png,kingambit,983,20,1200,100,135,120,60,85,50,"dark, steel",sprites\kingambit.png,35,10,20,0,15,-20
+rufflet,627,5,105,70,83,50,37,50,60,"normal, flying",sprites\rufflet.png,braviary,628,15,410,100,123,75,57,75,80,"normal, flying",sprites\braviary.png,30,40,25,20,25,20
+vullaby,629,5,90,70,55,75,45,65,60,"dark, flying",sprites\vullaby.png,mandibuzz,630,12,395,110,65,105,55,95,80,"dark, flying",sprites\mandibuzz.png,40,10,30,10,30,20
+deino,633,8,173,52,65,50,45,50,38,"dark, dragon",sprites\deino.png,zweilous,634,14,500,72,85,70,65,70,58,"dark, dragon",sprites\zweilous.png,20,20,20,20,20,20
+zweilous,634,14,500,72,85,70,65,70,58,"dark, dragon",sprites\zweilous.png,hydreigon,635,18,1600,92,105,90,125,90,98,"dark, dragon",sprites\hydreigon.png,20,20,20,60,20,40
+larvesta,636,11,288,55,85,55,50,55,60,"bug, fire",sprites\larvesta.png,volcarona,637,16,460,85,60,65,135,105,100,"bug, fire",sprites\volcarona.png,30,-25,10,85,50,40
+chespin,650,4,90,56,61,65,48,45,38,grass,sprites\chespin.png,quilladin,651,7,290,61,78,95,56,58,57,grass,sprites\quilladin.png,5,17,30,8,13,19
+quilladin,651,7,290,61,78,95,56,58,57,grass,sprites\quilladin.png,chesnaught,652,16,900,88,107,122,74,75,64,"grass, fighting",sprites\chesnaught.png,27,29,27,18,17,7
+fennekin,653,4,94,40,45,40,62,60,60,fire,sprites\fennekin.png,braixen,654,10,145,59,59,58,90,70,73,fire,sprites\braixen.png,19,14,18,28,10,13
+braixen,654,10,145,59,59,58,90,70,73,fire,sprites\braixen.png,delphox,655,15,390,75,69,72,114,100,104,"fire, psychic",sprites\delphox.png,16,10,14,24,30,31
+froakie,656,3,70,41,56,40,62,44,71,water,sprites\froakie.png,frogadier,657,6,109,54,63,52,83,56,97,water,sprites\frogadier.png,13,7,12,21,12,26
+frogadier,657,6,109,54,63,52,83,56,97,water,sprites\frogadier.png,greninja,658,15,400,72,95,67,103,71,122,"water, dark",sprites\greninja.png,18,32,15,20,15,25
+bunnelby,659,4,50,38,36,38,32,36,57,normal,sprites\bunnelby.png,diggersby,660,10,424,85,56,77,50,77,78,"normal, ground",sprites\diggersby.png,47,20,39,18,41,21
+fletchling,661,3,17,45,50,43,40,38,62,"normal, flying",sprites\fletchling.png,fletchinder,662,7,160,62,73,55,56,52,84,"fire, flying",sprites\fletchinder.png,17,23,12,16,14,22
+fletchinder,662,7,160,62,73,55,56,52,84,"fire, flying",sprites\fletchinder.png,talonflame,663,12,245,78,81,71,74,69,126,"fire, flying",sprites\talonflame.png,16,8,16,18,17,42
+scatterbug,664,3,25,38,35,40,27,25,35,bug,sprites\scatterbug.png,spewpa,665,3,84,45,22,60,27,30,29,bug,sprites\spewpa.png,7,-13,20,0,5,-6
+spewpa,665,3,84,45,22,60,27,30,29,bug,sprites\spewpa.png,vivillon,666,12,170,80,52,50,90,50,89,"bug, flying",sprites\vivillon.png,35,30,-10,63,20,60
+litleo,667,6,135,62,50,58,73,54,72,"fire, normal",sprites\litleo.png,pyroar,668,15,815,86,68,72,109,66,106,"fire, normal",sprites\pyroar.png,24,18,14,36,12,34
+flabebe,669,1,1,44,38,39,61,79,42,fairy,sprites\flabebe.png,floette,670,2,9,54,45,47,75,98,52,fairy,sprites\floette.png,10,7,8,14,19,10
+floette,670,2,9,54,45,47,75,98,52,fairy,sprites\floette.png,florges,671,11,100,78,65,68,112,154,75,fairy,sprites\florges.png,24,20,21,37,56,23
+skiddo,672,9,310,66,65,48,62,57,52,grass,sprites\skiddo.png,gogoat,673,17,910,123,100,62,97,81,68,grass,sprites\gogoat.png,57,35,14,35,24,16
+pancham,674,6,80,67,82,62,46,48,43,fighting,sprites\pancham.png,pangoro,675,21,1360,95,124,78,69,71,58,"fighting, dark",sprites\pangoro.png,28,42,16,23,23,15
+honedge,679,8,20,45,80,100,35,37,28,"steel, ghost",sprites\honedge.png,doublade,680,8,45,59,110,150,45,49,35,"steel, ghost",sprites\doublade.png,14,30,50,10,12,7
+spritzee,682,2,5,78,52,60,63,65,23,fairy,sprites\spritzee.png,aromatisse,683,8,155,101,72,72,99,89,29,fairy,sprites\aromatisse.png,23,20,12,36,24,6
+swirlix,684,4,35,62,48,66,59,57,49,fairy,sprites\swirlix.png,slurpuff,685,8,50,82,80,86,85,75,72,fairy,sprites\slurpuff.png,20,32,20,26,18,23
+inkay,686,4,35,53,54,53,37,46,45,"dark, psychic",sprites\inkay.png,malamar,687,15,470,86,92,88,68,75,73,"dark, psychic",sprites\malamar.png,33,38,35,31,29,28
+binacle,688,5,310,42,52,67,39,56,50,"rock, water",sprites\binacle.png,barbaracle,689,13,960,72,105,115,54,86,68,"rock, water",sprites\barbaracle.png,30,53,48,15,30,18
+skrelp,690,5,73,50,60,60,60,60,30,"poison, water",sprites\skrelp.png,dragalge,691,18,815,65,75,90,97,123,44,"poison, dragon",sprites\dragalge.png,15,15,30,37,63,14
+clauncher,692,5,83,50,53,62,58,63,44,water,sprites\clauncher.png,clawitzer,693,13,353,71,73,88,120,89,59,water,sprites\clawitzer.png,21,20,26,62,26,15
+helioptile,694,5,60,44,38,33,61,43,70,"electric, normal",sprites\helioptile.png,heliolisk,695,10,210,62,55,52,109,94,109,"electric, normal",sprites\heliolisk.png,18,17,19,48,51,39
+tyrunt,696,8,260,58,89,77,45,45,48,"rock, dragon",sprites\tyrunt.png,tyrantrum,697,25,2700,82,121,119,69,59,71,"rock, dragon",sprites\tyrantrum.png,24,32,42,24,14,23
+amaura,698,13,252,77,59,50,67,63,46,"rock, ice",sprites\amaura.png,aurorus,699,27,2250,123,77,72,99,92,58,"rock, ice",sprites\aurorus.png,46,18,22,32,29,12
+goomy,704,3,28,45,50,35,55,75,40,dragon,sprites\goomy.png,sliggoo,705,8,175,68,75,53,83,113,60,dragon,sprites\sliggoo.png,23,25,18,28,38,20
+sliggoo,705,8,175,68,75,53,83,113,60,dragon,sprites\sliggoo.png,goodra,706,20,1505,90,100,70,110,150,80,dragon,sprites\goodra.png,22,25,17,27,37,20
+phantump,708,4,70,43,70,48,50,60,38,"ghost, grass",sprites\phantump.png,trevenant,709,15,710,85,110,76,65,82,56,"ghost, grass",sprites\trevenant.png,42,40,28,15,22,18
+bergmite,712,10,995,55,69,85,32,35,28,ice,sprites\bergmite.png,avalugg,713,20,5050,95,117,184,44,46,28,ice,sprites\avalugg.png,40,48,99,12,11,0
+noibat,714,5,80,40,30,35,45,40,55,"flying, dragon",sprites\noibat.png,noivern,715,15,850,85,70,80,97,80,123,"flying, dragon",sprites\noivern.png,45,40,45,52,40,68
+rowlet,722,3,15,68,55,55,50,50,42,"grass, flying",sprites\rowlet.png,dartrix,723,7,160,78,75,75,70,70,52,"grass, flying",sprites\dartrix.png,10,20,20,20,20,10
+dartrix,723,7,160,78,75,75,70,70,52,"grass, flying",sprites\dartrix.png,decidueye,724,16,366,78,107,75,100,100,70,"grass, ghost",sprites\decidueye.png,0,32,0,30,30,18
+litten,725,4,43,45,65,40,60,40,70,fire,sprites\litten.png,torracat,726,7,250,65,85,50,80,50,90,fire,sprites\torracat.png,20,20,10,20,10,20
+torracat,726,7,250,65,85,50,80,50,90,fire,sprites\torracat.png,incineroar,727,18,830,95,115,90,80,90,60,"fire, dark",sprites\incineroar.png,30,30,40,0,40,-30
+popplio,728,4,75,50,54,54,66,56,40,water,sprites\popplio.png,brionne,729,6,175,60,69,69,91,81,50,water,sprites\brionne.png,10,15,15,25,25,10
+brionne,729,6,175,60,69,69,91,81,50,water,sprites\brionne.png,primarina,730,18,440,80,74,74,126,116,60,"water, fairy",sprites\primarina.png,20,5,5,35,35,10
+pikipek,731,3,12,35,75,30,30,30,65,"normal, flying",sprites\pikipek.png,trumbeak,732,6,148,55,85,50,40,50,75,"normal, flying",sprites\trumbeak.png,20,10,20,10,20,10
+trumbeak,732,6,148,55,85,50,40,50,75,"normal, flying",sprites\trumbeak.png,toucannon,733,11,260,80,120,75,75,75,60,"normal, flying",sprites\toucannon.png,25,35,25,35,25,-15
+yungoos,734,4,60,48,70,30,30,30,45,normal,sprites\yungoos.png,gumshoos,735,7,142,88,110,60,55,60,45,normal,sprites\gumshoos.png,40,40,30,25,30,0
+grubbin,736,4,44,47,62,45,55,45,46,bug,sprites\grubbin.png,charjabug,737,5,105,57,82,95,55,75,36,"bug, electric",sprites\charjabug.png,10,20,50,0,30,-10
+charjabug,737,5,105,57,82,95,55,75,36,"bug, electric",sprites\charjabug.png,vikavolt,738,15,450,77,70,90,145,75,43,"bug, electric",sprites\vikavolt.png,20,-12,-5,90,0,7
+crabrawler,739,6,70,47,82,57,42,47,63,fighting,sprites\crabrawler.png,crabominable,740,17,1800,97,132,77,62,67,43,"fighting, ice",sprites\crabominable.png,50,50,20,20,20,-20
+cutiefly,742,1,2,40,45,40,55,40,84,"bug, fairy",sprites\cutiefly.png,ribombee,743,2,5,60,55,60,95,70,124,"bug, fairy",sprites\ribombee.png,20,10,20,40,30,40
+mareanie,747,4,80,50,53,62,43,52,45,"poison, water",sprites\mareanie.png,toxapex,748,7,145,50,63,152,53,142,35,"poison, water",sprites\toxapex.png,0,10,90,10,90,-10
+mudbray,749,10,1100,70,100,70,45,55,45,ground,sprites\mudbray.png,mudsdale,750,25,9200,100,125,100,55,85,35,ground,sprites\mudsdale.png,30,25,30,10,30,-10
+dewpider,751,3,40,38,40,52,40,72,27,"water, bug",sprites\dewpider.png,araquanid,752,18,820,68,70,92,50,132,42,"water, bug",sprites\araquanid.png,30,30,40,10,60,15
+fomantis,753,3,15,40,55,35,50,35,35,grass,sprites\fomantis.png,lurantis,754,9,185,70,105,90,80,90,45,grass,sprites\lurantis.png,30,50,55,30,55,10
+morelull,755,2,15,40,35,55,65,75,15,"grass, fairy",sprites\morelull.png,shiinotic,756,10,115,60,45,80,90,100,30,"grass, fairy",sprites\shiinotic.png,20,10,25,25,25,15
+salandit,757,6,48,48,44,40,71,40,77,"poison, fire",sprites\salandit.png,salazzle,758,12,222,68,64,60,111,60,117,"poison, fire",sprites\salazzle.png,20,20,20,40,20,40
+stufful,759,5,68,70,75,50,45,50,50,"normal, fighting",sprites\stufful.png,bewear,760,21,1350,120,125,80,55,60,60,"normal, fighting",sprites\bewear.png,50,50,30,10,10,10
+bounsweet,761,3,32,42,30,38,30,38,32,grass,sprites\bounsweet.png,steenee,762,7,82,52,40,48,40,48,62,grass,sprites\steenee.png,10,10,10,10,10,30
+steenee,762,7,82,52,40,48,40,48,62,grass,sprites\steenee.png,tsareena,763,12,214,72,120,98,50,98,72,grass,sprites\tsareena.png,20,80,50,10,50,10
+wimpod,767,5,120,25,35,40,20,30,80,"bug, water",sprites\wimpod.png,golisopod,768,20,1080,75,125,140,60,90,40,"bug, water",sprites\golisopod.png,50,90,100,40,60,-40
+sandygast,769,5,700,55,55,80,70,45,15,"ghost, ground",sprites\sandygast.png,palossand,770,13,2500,85,75,110,100,75,35,"ghost, ground",sprites\palossand.png,30,20,30,30,30,20
+type-null,772,19,1205,95,95,95,95,95,59,normal,sprites\type-null.png,silvally,773,23,1005,95,95,95,95,95,95,normal,sprites\silvally.png,0,0,0,0,0,36
+jangmo-o,782,6,297,45,55,65,45,45,45,dragon,sprites\jangmo-o.png,hakamo-o,783,12,470,55,75,90,65,70,65,"dragon, fighting",sprites\hakamo-o.png,10,20,25,20,25,20
+hakamo-o,783,12,470,55,75,90,65,70,65,"dragon, fighting",sprites\hakamo-o.png,kommo-o,784,16,782,75,110,125,100,105,85,"dragon, fighting",sprites\kommo-o.png,20,35,35,35,35,20
+cosmog,789,2,1,43,29,31,29,31,37,psychic,sprites\cosmog.png,cosmoem,790,1,9999,43,29,131,29,131,37,psychic,sprites\cosmoem.png,0,0,100,0,100,0
+cosmoem,790,1,9999,43,29,131,29,131,37,psychic,sprites\cosmoem.png,solgaleo,791,34,2300,137,137,107,113,89,97,"psychic, steel",sprites\solgaleo.png,94,108,-24,84,-42,60
+cosmoem,790,1,9999,43,29,131,29,131,37,psychic,sprites\cosmoem.png,lunala,792,40,1200,137,113,89,137,107,97,"psychic, ghost",sprites\lunala.png,94,84,-42,108,-24,60
+poipole,803,6,18,67,73,67,73,67,73,poison,sprites\poipole.png,naganadel,804,36,1500,73,73,73,127,73,121,"poison, dragon",sprites\naganadel.png,6,0,6,54,6,48
+grookey,810,3,50,50,65,50,40,40,65,grass,sprites\grookey.png,thwackey,811,7,140,70,85,70,55,60,80,grass,sprites\thwackey.png,20,20,20,15,20,15
+thwackey,811,7,140,70,85,70,55,60,80,grass,sprites\thwackey.png,rillaboom,812,21,900,100,125,90,60,70,85,grass,sprites\rillaboom.png,30,40,20,5,10,5
+scorbunny,813,3,45,50,71,40,40,40,69,fire,sprites\scorbunny.png,raboot,814,6,90,65,86,60,55,60,94,fire,sprites\raboot.png,15,15,20,15,20,25
+raboot,814,6,90,65,86,60,55,60,94,fire,sprites\raboot.png,cinderace,815,14,330,80,116,75,65,75,119,fire,sprites\cinderace.png,15,30,15,10,15,25
+sobble,816,3,40,50,40,40,70,40,70,water,sprites\sobble.png,drizzile,817,7,115,65,60,55,95,55,90,water,sprites\drizzile.png,15,20,15,25,15,20
+drizzile,817,7,115,65,60,55,95,55,90,water,sprites\drizzile.png,inteleon,818,19,452,70,85,65,125,65,120,water,sprites\inteleon.png,5,25,10,30,10,30
+skwovet,819,3,25,70,55,55,35,35,25,normal,sprites\skwovet.png,greedent,820,6,60,120,95,95,55,75,20,normal,sprites\greedent.png,50,40,40,20,40,-5
+rookidee,821,2,18,38,47,35,33,35,57,flying,sprites\rookidee.png,corvisquire,822,8,160,68,67,55,43,55,77,flying,sprites\corvisquire.png,30,20,20,10,20,20
+corvisquire,822,8,160,68,67,55,43,55,77,flying,sprites\corvisquire.png,corviknight,823,22,750,98,87,105,53,85,67,"flying, steel",sprites\corviknight.png,30,20,50,10,30,-10
+blipbug,824,4,80,25,20,20,25,45,45,bug,sprites\blipbug.png,dottler,825,4,195,50,35,80,50,90,30,"bug, psychic",sprites\dottler.png,25,15,60,25,45,-15
+dottler,825,4,195,50,35,80,50,90,30,"bug, psychic",sprites\dottler.png,orbeetle,826,4,408,60,45,110,80,120,90,"bug, psychic",sprites\orbeetle.png,10,10,30,30,30,60
+nickit,827,6,89,40,28,28,47,52,50,dark,sprites\nickit.png,thievul,828,12,199,70,58,58,87,92,90,dark,sprites\thievul.png,30,30,30,40,40,40
+gossifleur,829,4,22,40,40,60,40,60,10,grass,sprites\gossifleur.png,eldegoss,830,5,25,60,50,90,80,120,60,grass,sprites\eldegoss.png,20,10,30,40,60,50
+wooloo,831,6,60,42,40,55,40,45,48,normal,sprites\wooloo.png,dubwool,832,13,430,72,80,100,60,90,88,normal,sprites\dubwool.png,30,40,45,20,45,40
+chewtle,833,3,85,50,64,50,38,38,44,water,sprites\chewtle.png,drednaw,834,10,1155,90,115,90,48,68,74,"water, rock",sprites\drednaw.png,40,51,40,10,30,30
+yamper,835,3,135,59,45,50,40,50,26,electric,sprites\yamper.png,boltund,836,10,340,69,90,60,90,60,121,electric,sprites\boltund.png,10,45,10,50,10,95
+rolycoly,837,3,120,30,40,50,40,50,30,rock,sprites\rolycoly.png,carkol,838,11,780,80,60,90,60,70,50,"rock, fire",sprites\carkol.png,50,20,40,20,20,20
+carkol,838,11,780,80,60,90,60,70,50,"rock, fire",sprites\carkol.png,coalossal,839,28,3105,110,80,120,80,90,30,"rock, fire",sprites\coalossal.png,30,20,30,20,20,-20
+applin,840,2,5,40,40,80,40,40,20,"grass, dragon",sprites\applin.png,flapple,841,3,10,70,110,80,95,60,70,"grass, dragon",sprites\flapple.png,30,70,0,55,20,50
+applin,840,2,5,40,40,80,40,40,20,"grass, dragon",sprites\applin.png,appletun,842,4,130,110,85,80,100,80,30,"grass, dragon",sprites\appletun.png,70,45,0,60,40,10
+applin,840,2,5,40,40,80,40,40,20,"grass, dragon",sprites\applin.png,dipplin,1011,4,97,80,80,110,95,80,40,"grass, dragon",sprites\dipplin.png,40,40,30,55,40,20
+dipplin,1011,4,97,80,80,110,95,80,40,"grass, dragon",sprites\dipplin.png,hydrapple,1019,18,930,106,80,110,120,80,44,"grass, dragon",sprites\hydrapple.png,26,0,0,25,0,4
+silicobra,843,22,76,52,57,75,35,50,46,ground,sprites\silicobra.png,sandaconda,844,38,655,72,107,125,65,70,71,ground,sprites\sandaconda.png,20,50,50,30,20,25
+arrokuda,846,5,10,41,63,40,40,30,66,water,sprites\arrokuda.png,barraskewda,847,13,300,61,123,60,60,50,136,water,sprites\barraskewda.png,20,60,20,20,20,70
+sizzlipede,850,7,10,50,65,45,50,50,45,"fire, bug",sprites\sizzlipede.png,centiskorch,851,30,1200,100,115,65,90,90,65,"fire, bug",sprites\centiskorch.png,50,50,20,40,40,20
+clobbopus,852,6,40,50,68,60,50,50,32,fighting,sprites\clobbopus.png,grapploct,853,16,390,80,118,90,70,80,42,fighting,sprites\grapploct.png,30,50,30,20,30,10
+sinistea,854,1,2,40,45,45,74,54,50,ghost,sprites\sinistea.png,polteageist,855,2,4,60,65,65,134,114,70,ghost,sprites\polteageist.png,20,20,20,60,60,20
+hatenna,856,4,34,42,30,45,56,53,39,psychic,sprites\hatenna.png,hattrem,857,6,48,57,40,65,86,73,49,psychic,sprites\hattrem.png,15,10,20,30,20,10
+hattrem,857,6,48,57,40,65,86,73,49,psychic,sprites\hattrem.png,hatterene,858,21,51,57,90,95,136,103,29,"psychic, fairy",sprites\hatterene.png,0,50,30,50,30,-20
+impidimp,859,4,55,45,45,30,55,40,50,"dark, fairy",sprites\impidimp.png,morgrem,860,8,125,65,60,45,75,55,70,"dark, fairy",sprites\morgrem.png,20,15,15,20,15,20
+morgrem,860,8,125,65,60,45,75,55,70,"dark, fairy",sprites\morgrem.png,grimmsnarl,861,15,610,95,120,65,95,75,60,"dark, fairy",sprites\grimmsnarl.png,30,60,20,20,20,-10
+milcery,868,2,3,45,40,40,50,61,34,fairy,sprites\milcery.png,alcremie,869,3,5,65,60,75,110,121,64,fairy,sprites\alcremie.png,20,20,35,60,60,30
+snom,872,3,38,30,25,35,45,30,20,"ice, bug",sprites\snom.png,frosmoth,873,13,420,70,65,60,125,90,65,"ice, bug",sprites\frosmoth.png,40,40,25,80,60,45
+cufant,878,12,1000,72,80,49,40,49,40,steel,sprites\cufant.png,copperajah,879,30,6500,122,130,69,80,69,30,steel,sprites\copperajah.png,50,50,20,40,20,-10
+duraludon,884,18,400,70,95,115,120,50,85,"steel, dragon",sprites\duraludon.png,archaludon,1018,20,600,90,105,130,125,65,85,"steel, dragon",sprites\archaludon.png,20,10,15,5,15,0
+dreepy,885,5,20,28,60,30,40,30,82,"dragon, ghost",sprites\dreepy.png,drakloak,886,14,110,68,80,50,60,50,102,"dragon, ghost",sprites\drakloak.png,40,20,20,20,20,20
+drakloak,886,14,110,68,80,50,60,50,102,"dragon, ghost",sprites\drakloak.png,dragapult,887,30,500,88,120,75,100,75,142,"dragon, ghost",sprites\dragapult.png,20,40,25,40,25,40
+sprigatito,906,4,41,40,61,54,45,45,65,grass,sprites\sprigatito.png,floragato,907,9,122,61,80,63,60,63,83,grass,sprites\floragato.png,21,19,9,15,18,18
+floragato,907,9,122,61,80,63,60,63,83,grass,sprites\floragato.png,meowscarada,908,15,312,76,110,70,81,70,123,"grass, dark",sprites\meowscarada.png,15,30,7,21,7,40
+fuecoco,909,4,98,67,45,59,63,40,36,fire,sprites\fuecoco.png,crocalor,910,10,307,81,55,78,90,58,49,fire,sprites\crocalor.png,14,10,19,27,18,13
+crocalor,910,10,307,81,55,78,90,58,49,fire,sprites\crocalor.png,skeledirge,911,16,3265,104,75,100,110,75,66,"fire, ghost",sprites\skeledirge.png,23,20,22,20,17,17
+quaxly,912,5,61,55,65,45,50,45,50,water,sprites\quaxly.png,quaxwell,913,12,215,70,85,65,65,60,65,water,sprites\quaxwell.png,15,20,20,15,15,15
+quaxwell,913,12,215,70,85,65,65,60,65,water,sprites\quaxwell.png,quaquaval,914,18,619,85,120,80,85,75,85,"water, fighting",sprites\quaquaval.png,15,35,15,20,15,20
+tarountula,917,3,40,35,41,45,29,40,20,bug,sprites\tarountula.png,spidops,918,10,165,60,79,92,52,86,35,bug,sprites\spidops.png,25,38,47,23,46,15
+nymble,919,2,10,33,46,40,21,25,45,bug,sprites\nymble.png,lokix,920,10,175,71,102,78,52,55,92,"bug, dark",sprites\lokix.png,38,56,38,31,30,47
+pawmi,921,3,25,45,50,20,40,25,60,electric,sprites\pawmi.png,pawmo,922,4,65,60,75,40,50,40,85,"electric, fighting",sprites\pawmo.png,15,25,20,10,15,25
+pawmo,922,4,65,60,75,40,50,40,85,"electric, fighting",sprites\pawmo.png,pawmot,923,9,410,70,115,70,70,60,105,"electric, fighting",sprites\pawmot.png,10,40,30,20,20,20
+fidough,926,3,109,37,55,70,30,55,65,fairy,sprites\fidough.png,dachsbun,927,5,149,57,80,115,50,80,95,fairy,sprites\dachsbun.png,20,25,45,20,25,30
+smoliv,928,3,65,41,35,45,58,51,30,"grass, normal",sprites\smoliv.png,dolliv,929,6,119,52,53,60,78,78,33,"grass, normal",sprites\dolliv.png,11,18,15,20,27,3
+dolliv,929,6,119,52,53,60,78,78,33,"grass, normal",sprites\dolliv.png,arboliva,930,14,482,78,69,90,125,109,39,"grass, normal",sprites\arboliva.png,26,16,30,47,31,6
+nacli,932,4,160,55,55,75,35,35,25,rock,sprites\nacli.png,naclstack,933,6,1050,60,60,100,35,65,35,rock,sprites\naclstack.png,5,5,25,0,30,10
+naclstack,933,6,1050,60,60,100,35,65,35,rock,sprites\naclstack.png,garganacl,934,23,2400,100,100,130,45,90,35,rock,sprites\garganacl.png,40,40,30,10,25,0
+charcadet,935,6,105,40,50,40,50,40,35,fire,sprites\charcadet.png,armarouge,936,15,850,85,60,100,125,80,75,"fire, psychic",sprites\armarouge.png,45,10,60,75,40,40
+charcadet,935,6,105,40,50,40,50,40,35,fire,sprites\charcadet.png,ceruledge,937,16,620,75,125,80,60,100,85,"fire, ghost",sprites\ceruledge.png,35,75,40,10,60,50
+tadbulb,938,3,4,61,31,41,59,35,45,electric,sprites\tadbulb.png,bellibolt,939,12,1130,109,64,91,103,83,45,electric,sprites\bellibolt.png,48,33,50,44,48,0
+wattrel,940,4,36,40,40,35,55,40,70,"electric, flying",sprites\wattrel.png,kilowattrel,941,14,386,70,70,60,105,60,125,"electric, flying",sprites\kilowattrel.png,30,30,25,50,20,55
+maschiff,942,5,160,60,78,60,40,51,51,dark,sprites\maschiff.png,mabosstiff,943,11,610,80,120,90,60,70,85,dark,sprites\mabosstiff.png,20,42,30,20,19,34
+shroodle,944,2,7,40,65,35,40,35,75,"poison, normal",sprites\shroodle.png,grafaiai,945,7,272,63,95,65,80,72,110,"poison, normal",sprites\grafaiai.png,23,30,30,40,37,35
+bramblin,946,6,6,40,65,30,45,35,60,"grass, ghost",sprites\bramblin.png,brambleghast,947,12,60,55,115,70,80,70,90,"grass, ghost",sprites\brambleghast.png,15,50,40,35,35,30
+toedscool,948,9,330,40,40,35,50,100,70,"ground, grass",sprites\toedscool.png,toedscruel,949,19,580,80,70,65,80,120,100,"ground, grass",sprites\toedscruel.png,40,30,30,30,20,30
+capsakid,951,3,30,50,62,40,62,40,50,grass,sprites\capsakid.png,scovillain,952,9,150,65,108,65,108,65,75,"grass, fire",sprites\scovillain.png,15,46,25,46,25,25
+rellor,953,2,10,41,50,60,31,58,30,bug,sprites\rellor.png,rabsca,954,3,35,75,50,85,115,100,45,"bug, psychic",sprites\rabsca.png,34,0,25,84,42,15
+flittle,955,2,15,30,35,30,55,30,75,psychic,sprites\flittle.png,espathra,956,19,900,95,60,60,101,60,105,psychic,sprites\espathra.png,65,25,30,46,30,30
+tinkatink,957,4,89,50,45,45,35,64,58,"fairy, steel",sprites\tinkatink.png,tinkatuff,958,7,591,65,55,55,45,82,78,"fairy, steel",sprites\tinkatuff.png,15,10,10,10,18,20
+tinkatuff,958,7,591,65,55,55,45,82,78,"fairy, steel",sprites\tinkatuff.png,tinkaton,959,7,1128,85,75,77,70,105,94,"fairy, steel",sprites\tinkaton.png,20,20,22,25,23,16
+wiglett,960,12,18,10,55,25,35,25,95,water,sprites\wiglett.png,wugtrio,961,12,54,35,100,50,50,70,120,water,sprites\wugtrio.png,25,45,25,15,45,25
+varoom,965,10,350,45,70,63,30,45,47,"steel, poison",sprites\varoom.png,revavroom,966,18,1200,80,119,90,54,67,90,"steel, poison",sprites\revavroom.png,35,49,27,24,22,43
+glimmet,969,7,80,48,35,42,105,60,60,"rock, poison",sprites\glimmet.png,glimmora,970,15,450,83,55,90,130,81,86,"rock, poison",sprites\glimmora.png,35,20,48,25,21,26
+greavard,971,6,350,50,61,60,30,55,34,ghost,sprites\greavard.png,houndstone,972,20,150,72,101,100,50,97,68,ghost,sprites\houndstone.png,22,40,40,20,42,34
+cetoddle,974,12,450,108,68,45,30,40,43,ice,sprites\cetoddle.png,cetitan,975,45,7000,170,113,65,45,55,73,ice,sprites\cetitan.png,62,45,20,15,15,30
+frigibax,996,5,170,65,75,45,35,45,55,"dragon, ice",sprites\frigibax.png,arctibax,997,8,300,90,95,66,45,65,62,"dragon, ice",sprites\arctibax.png,25,20,21,10,20,7
+arctibax,997,8,300,90,95,66,45,65,62,"dragon, ice",sprites\arctibax.png,baxcalibur,998,21,2100,115,145,92,75,86,87,"dragon, ice",sprites\baxcalibur.png,25,50,26,30,21,25
+gimmighoul,999,3,50,45,30,70,75,70,10,ghost,sprites\gimmighoul.png,gholdengo,1000,12,300,87,60,95,133,91,84,"steel, ghost",sprites\gholdengo.png,42,30,25,58,21,74
+poltchageist,1012,1,11,40,45,45,74,54,50,"grass, ghost",sprites\poltchageist.png,sinistcha,1013,2,22,71,60,106,121,80,70,"grass, ghost",sprites\sinistcha.png,31,15,61,47,26,20
